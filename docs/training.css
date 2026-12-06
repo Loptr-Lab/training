@@ -131,3 +131,13 @@ select{max-width:100%}
 .home-routes{grid-row:2;width:100%;min-width:0}
 .home-routes ul{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;list-style:none;margin:0;padding:0}
 .home-routes li+li{margin-block-start:0}
+
+/* Training homepage only: six main content cells in three rows of two.
+   Preserve source order and use one column on narrow screens or largest text. */
+.training-home-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;align-items:start}
+.training-home-grid>*{min-width:0;margin:0}
+.training-home-grid>.home-grid-cell{display:grid;gap:1.25rem;min-width:0}
+.training-home-grid .home-section-grid{grid-template-columns:minmax(0,1fr)}
+.training-home-grid .checks{grid-template-columns:minmax(0,1fr)}
+@media(min-width:48rem){.training-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
+:root[data-text-size=largest] .training-home-grid{grid-template-columns:minmax(0,1fr)}

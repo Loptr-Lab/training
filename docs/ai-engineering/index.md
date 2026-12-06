@@ -38,6 +38,7 @@ Learn to use AI deliberately, evaluate outputs, choose tools, and understand AI-
 - [PLAY IT FORWARD Experiment 02: Creative Infrastructure Audit](applied-projects/play-it-forward/02-creative-infrastructure-pilot.md) — proposed measurable experiment using existing assets and channels.
 
 ## Resources
+- [Ada Lovelace: computation, creativity and human agency](resources/ada-lovelace.html) — historical foundations and tabletop design references.
 - [Providers and model platforms](resources/providers-platforms.md)
 - [Creative and development tools](resources/creative-development-tools.md)
 - [AI filmmaking learning resources](resources/ai-filmmaking.html)
