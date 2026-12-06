@@ -6,3 +6,6 @@ Many language models generate sequentially and outputs may vary. Fluency does no
 **Practice:** Fictional gallery hours: Tuesday–Saturday, 11 a.m.–6 p.m.; closed Sunday/Monday. Ask a hypothetical assistant to recommend Sunday. Identify the contradiction and correct it.
 
 Check: Explain training vs inference; why tokens differ from words; what evidence verifies opening hours.
+
+## Historical foundations
+[ Ada Lovelace: computation, creativity and human agency](../resources/ada-lovelace.html) introduces symbolic computation and the distinction between human intent and machine operations.
