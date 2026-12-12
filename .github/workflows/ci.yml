@@ -30,6 +30,9 @@ jobs:
         run: |
           node scripts/build-independent-work.cjs --check
           node --test test/independent-work.test.cjs
+
+      - name: Validate local Creative Filing contract
+        run: node scripts/test-creative-filing.mjs
       - name: Verify tests or expected starter state
         shell: bash
         run: |
