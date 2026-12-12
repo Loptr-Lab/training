@@ -10,7 +10,6 @@ Financial support is optional and sustains infrastructure, maintenance, accessib
 
 [Full mission and participation terms](https://github.com/ibloud/ibloud.github.io/blob/main/MISSION.md).
 
-
 An accessibility-first guide for turning work and creative goals into a technology, training, funding-research, and documentation plan.
 
 ## Why this training exists — confirmed 18 October 2026
@@ -27,14 +26,27 @@ The [guide homepage](./docs/index.html) is the canonical orientation page. It as
 
 | Go to | Use it to |
 | --- | --- |
+| [The Threshold introductory fit class](./docs/threshold-fit.html) | Required reading and mutual-fit preparation before scoped collaboration. |
+| [Independent-work pathway](./docs/independent-work.html) | Choose project contributions, paid client work or self-employment preparation. |
 | [Career tracks](./docs/tracks/index.md) | Start with the work you want to do. |
+| [Art & Animation learning path](./docs/tracks/art-animation.html) | Drawing fundamentals, gesture, visual development and portfolio practice; includes a curated Proko resource path. |
 | [Accessibility](./docs/accessibility/index.md) | Describe functional barriers without disclosing unnecessary medical information. |
 | [Technology planning](./docs/technology-planning/index.md) | Translate tasks and barriers into minimum, preferred, and alternative configurations. |
 | [Funding research](./docs/funding/README.md) | Research programs by jurisdiction and verify current rules. |
+| [AI literacy and rubric writing](./docs/ai-literacy/index.html) | Learn to question and evaluate fictional AI responses; no coding or account required. |
+| [AI Engineering: Prompting, Context & Reliable Outputs](./docs/ai-engineering/index.md) | Learn prompt design, context, model selection, evaluation, AI applications, agent reliability and generative media; includes practical exercises, optional AI filmmaking resources, and a documented ScreenWeaver MCP integration. |
+| [Case studies & creative infrastructure](./docs/ai-engineering/case-studies/index.md) | Review evidence-led creator case studies, decision briefs, and applied experiments. |
+| [Designing Humanity into Technology](./docs/research/index.html) | Read the working practice-research framework on organizational leadership, technology, games and human well-being. |
 | [MCP prompt library](./docs/prompts/README.md) | Use AI research while preserving human judgment and source verification. |
 | [Preparation templates](./docs/templates/README.md) | Prepare a needs statement, quotes, questions, and an approval packet. |
 | [Worked example](./docs/case-study/README.md) | Follow an anonymized retraining plan from goal through lessons learned. |
 | [Legacy curriculum reference](./LEGACY_TRAINING_MANUAL.md) | Consult preserved predecessor material from the earlier README. |
+
+## Project asset learning resources
+
+The existing [game-development track](./docs/tracks/game-development.html#polyfork-resources) now lists the reviewed Polyfork candidates for Duet and Rhapsody, provenance checks and one bounded learning exercise. These are references, not integrated assets or accepted release work.
+
+The same track includes [optional AI tool practice](./docs/tracks/game-development.html#optional-ai-tools): Claude, Meshy, fal, Hyper3D, Tripo, Rokoko and iClone, with learning objectives, access checks and no-account alternatives. Dated event offers are separate from lasting instruction; hands-on vendor acceptance remains untested.
 
 ## Contribute — junior developers and senior architects welcome
 
@@ -51,3 +63,11 @@ This repository provides educational information and preparation tools. It does 
 Share functional needs and vocational tasks—not passwords, credentials, government identifiers, case numbers, medical records, benefit letters, or confidential documents.
 
 See [contributor safety and governance](./CONTRIBUTOR_SAFETY_AND_GOVERNANCE.md) before contributing.
+
+## Learning value
+
+[Before You Pay for an AI Course, What Could You Build?](docs/before-you-pay-for-ai-training.html) connects existing exercises, portfolio evidence and a dated character-design workshop with questions to ask about paid learning outcomes.
+
+## Production publication
+
+Public Training lives at https://loptrlab.com/training/ . Vercel is for review previews. After merging documentation, follow `docs/TRAINING_PUBLICATION.md` in Loptr-Lab/veiled-dominion-engine and run its existing `scripts/sync-training-site.py` against the merged Training checkout. Commit the generated publication, sitemaps and source record there; verify the exact branded page before sharing it. A Training merge alone does not publish the branded site.
