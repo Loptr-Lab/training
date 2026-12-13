@@ -15,7 +15,7 @@ We value direct, technically rigorous feedback. Criticism of code and architectu
 3. Select a small change: fix a broken link, improve a confusing instruction, correct mobile reflow, add a missing label, or repair a reproducible defect.
 4. Fork this repository on GitHub; create a descriptive branch in your fork.
 5. Edit the source. For HTML pages in `docs/`, check page titles, shared CSS, relative links, mobile widths, keyboard navigation, and visible focus. Keep source Markdown and styled HTML consistent when both are present.
-6. Preview the changed HTML using a local static server or a trusted preview of your own fork. GitHub's source viewer is **not** a rendered-site preview. The public site is [Loptr Lab Training](https://loptr-lab.github.io/training/); it reflects the published branch, not your unmerged changes.
+6. Preview the changed HTML using a local static server or a trusted preview of your own fork. GitHub's source viewer is **not** a rendered-site preview. The branded [Loptr Lab Training production route](https://loptrlab.com/training/) is the canonical route for reviewing published behavior. [GitHub Pages](https://loptr-lab.github.io/training/) is an alias and may reflect a different source snapshot; do not assume its landing page is synchronized with the branded route, even if both declare the branded URL as canonical. Check the canonical route when reporting published behavior. Neither route shows your unmerged changes.
 7. Open a pull request against `Loptr-Lab/training:main`. Explain what changed, why, how you tested it, and any limitations. Screenshots are optional; never include private data.
 8. Respond to review notes. A maintainer decides whether and when a change merges.
 
@@ -34,6 +34,40 @@ Skip the introductory steps if you know the workflow. Please contribute **verifi
 **Good review:** “At 320px, the comparison table overflows and hides the second column. Reproduce in Safari; I propose a scrollable table wrapper and a focus-visible cue, with the viewport test attached.”
 
 **Not useful:** “This site is terrible. Rewrite everything.”
+
+## Find the code before changing it
+
+Choose the actual project repository; the Training exercise is optional, including for experienced professionals. You do not need to complete beginner lessons to review a project.
+
+| Project | First source to inspect | Run and verify | Boundary |
+| --- | --- | --- | --- |
+| [Violet’s Revenge](https://github.com/ibloud/violets-revenge) | [`docs/TRAINEE-ONBOARDING.md`](https://github.com/ibloud/violets-revenge/blob/main/docs/TRAINEE-ONBOARDING.md), then the `/demo/` entry and `demo/engine/rules.js` | Static server; `node --test demo/test/*.test.js` | The precinct is a proposal prototype, not approved canon or full online multiplayer. |
+| [Veiled Dominion](https://github.com/Loptr-Lab/veiled-dominion-engine) | [`docs/CANON_AND_CONTINUITY.md`](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/main/docs/CANON_AND_CONTINUITY.md) and [`docs/DEVELOPMENT_ENVIRONMENT.md`](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/main/docs/DEVELOPMENT_ENVIRONMENT.md) | Node exercise checks; inspect the documented baseline before attributing failures to your work | Four-player design, partial C# scaffolds and the 6×6 exercise are different artifacts. No disputed rule is resolved by this orientation. |
+| [Battle the Beast](https://github.com/ibloud/battle-the-beast) | README project map, `story/battle-the-beast.ink`, `scripts/compile-story.js`, `src/main.js` | `npm install`, `npm run dev`, `npm run build` | Historical fan-work references stay in the archive; only documented design principles transfer. |
+
+For one observable behavior, record the input, entry point, function, state change, output and verification in the relevant issue. Ask, “I followed this input to this function; is this the intended implementation?” A partial trace is a useful question, not a prerequisite for being heard. Confirm the issue is current, unassigned and not already covered by a PR; agree scope and reviewer before implementation. If you stop, leave the source/build, reproduction, findings and next action in that same issue.
+
+### Training’s own exercise baseline
+
+For an optional local exercise, use Node.js 20+ and run from this repository root:
+
+```bash
+npm ci
+npm run typecheck
+npm test -- --runInBand
+```
+
+Read [CANDIDATE.md](CANDIDATE.md), [types.ts](types.ts), and the existing [legacy exercise specification](LEGACY_TRAINING_MANUAL.md) first. `engine.ts` intentionally throws `Not implemented`; in the 7 November 2026 baseline, typecheck passed and all 24 exercise tests failed. The CI workflow explicitly permits this starter state. Green CI therefore does not mean the exercise is implemented. Do not edit mandatory tests to make them pass.
+
+For example, `engine.test.ts` constructs a board and calls `getLegalMoves` in `engine.ts`; the current visible result is a failing assertion caused by the placeholder. Implementing movement is an optional exercise under its scoring contract, not a required first contribution or a completed game. The tracked `.devcontainer/devcontainer.json` supports Codespaces; this audit ran local Node, not Codespaces. On an iPad, use GitHub source/issue review and published browser examples; a local terminal is not assumed.
+
+### Experienced review and independent evaluation
+
+Go directly to the project architecture, tests and unresolved decisions above. Code, production, QA, narrative and accessibility reviews can have bounded scopes; military veteran status does not determine technical skill or availability.
+
+Independent industry evaluation is still needed in addition to maintainer review and this AI-assisted audit. The evaluator must have a verifiable professional role and credits on shipped projects with substantiated profitable outcomes. Credits alone do not establish profitability. Use the [evaluator qualification and evidence requirements](https://ibloud.github.io/collaborate/#independent-evaluation); no qualified evaluator or completed evaluation is asserted here. This requirement applies to the independent evaluation role, not ordinary contributors. Agree paid or voluntary terms in writing before work.
+
+See the [dated orientation audit](docs/CONTRIBUTOR_ORIENTATION_AUDIT.md) for executed journeys, exact failures and issue-readiness decisions.
 
 ## The contribution contract
 
