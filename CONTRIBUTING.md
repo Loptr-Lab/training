@@ -13,7 +13,7 @@ We value direct, technically rigorous feedback. Criticism of code and architectu
 3. Select a small change: fix a broken link, improve a confusing instruction, correct mobile reflow, add a missing label, or repair a reproducible defect.
 4. Fork this repository on GitHub; create a descriptive branch in your fork.
 5. Edit the source. For HTML pages in `docs/`, check page titles, shared CSS, relative links, mobile widths, keyboard navigation, and visible focus. Keep source Markdown and styled HTML consistent when both are present.
-6. Preview the changed HTML using a local static server or a trusted preview of your own fork. GitHub's source viewer is **not** a rendered-site preview. The public site is [Loptr Lab Training](https://loptr-lab.github.io/training/); it reflects the published branch, not your unmerged changes.
+6. Preview the changed HTML using a local static server or a trusted preview of your own fork. GitHub's source viewer is **not** a rendered-site preview. The branded [Loptr Lab Training production route](https://loptrlab.com/training/) is the canonical route for reviewing published behavior. [GitHub Pages](https://loptr-lab.github.io/training/) is an alias and may reflect a different source snapshot; do not assume its landing page is synchronized with the branded route, even if both declare the branded URL as canonical. Check the canonical route when reporting published behavior. Neither route shows your unmerged changes.
 7. Open a pull request against `Loptr-Lab/training:main`. Explain what changed, why, how you tested it, and any limitations. Screenshots are optional; never include private data.
 8. Respond to review notes. A maintainer decides whether and when a change merges.
 
