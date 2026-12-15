@@ -34,6 +34,17 @@ This applies lessons from the [HyperDot / Tribe Games / GLITCH case study](../..
 4. Use one rights-cleared creative asset to demonstrate a path from discovery to a meaningful offer.
 5. Record human edits, tools, costs, time and decisions. Review AI output before use.
 
+## Applied music-learning pathway
+
+Use the existing music-learning routes for one bounded creative-infrastructure test. Start with a learner goal, compare one original production decision, then record the result, accessibility barriers, rights and human edits. No purchase or account is required for the core original exercises; external tools have separate access and license terms.
+
+- [Learn a Cover — self-paced cover practice](https://loptr-lab.github.io/pay-it-forward/music/learn-a-cover/) — Choose a song and use an authorized arrangement; the existing page explains Synthesia keyboard practice.
+- [Johnson — music production tutor](https://ibloud.github.io/tarantula-clone-hero/tutor.html) — Explore rhythm, vocal delivery and arrangement through original exercises; the expanded production studio is under review.
+- [Original music and code exercise](https://ibloud.github.io/ren-tap-tap-revenge/lesson.html) — Change one musical variable and describe the effect; timed play is optional.
+- [Proposed Songcode music-as-code pilot](https://github.com/ibloud/tarantula-clone-hero/pull/7) — Review the optional test proposal; no established integration or confirmed partnership.
+
+Record which route was available, what changed musically, and whether the learner can explain the change. Do not infer artist approval or research outcomes from participation.
+
 ## Measures
 
 | Dimension | Measure | Evidence |
