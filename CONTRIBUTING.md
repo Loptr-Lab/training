@@ -57,7 +57,7 @@ npm run typecheck
 npm test -- --runInBand
 ```
 
-Read [CANDIDATE.md](CANDIDATE.md), [types.ts](types.ts), and the existing [legacy exercise specification](LEGACY_TRAINING_MANUAL.md) first. `engine.ts` intentionally throws `Not implemented`; in the 7 November 2026 baseline, typecheck passed and all 24 exercise tests failed. The CI workflow explicitly permits this starter state. Green CI therefore does not mean the exercise is implemented. Do not edit mandatory tests to make them pass.
+Read [CANDIDATE.md](CANDIDATE.md), [types.ts](types.ts), and the existing [legacy exercise specification](LEGACY_TRAINING_MANUAL.md) first. `engine.ts` intentionally throws `Not implemented`; in the 7 November 2026 baseline, typecheck passed and all 24 exercise tests failed. For unrelated documentation and publication changes, CI permits only the unchanged public starter's exact 24 baseline failures in `engine.test.ts` and `edge-rules.test.ts`, verifying the starter/contract hashes and failure reasons. Other suites and publication checks must pass. Candidate implementations must pass the full mandatory Jest suite. Green publication CI therefore does not mean the exercise is implemented. Do not edit mandatory tests to make them pass.
 
 For example, `engine.test.ts` constructs a board and calls `getLegalMoves` in `engine.ts`; the current visible result is a failing assertion caused by the placeholder. Implementing movement is an optional exercise under its scoring contract, not a required first contribution or a completed game. The tracked `.devcontainer/devcontainer.json` supports Codespaces; this audit ran local Node, not Codespaces. On an iPad, use GitHub source/issue review and published browser examples; a local terminal is not assumed.
 

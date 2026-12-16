@@ -30,19 +30,51 @@ jobs:
         run: |
           node scripts/build-independent-work.cjs --check
           node --test test/independent-work.test.cjs
-      - name: Verify tests or expected starter state
+      - name: Verify Jest suites and unchanged candidate starter baseline
         shell: bash
         run: |
+          report="$RUNNER_TEMP/jest-publication.json"
           set +e
-          npm test -- --runInBand
+          npm test -- --runInBand --json --outputFile="$report"
           result=$?
           set -e
           if [ "$result" -eq 0 ]; then
             exit 0
           fi
-          if grep -q "Not implemented" engine.ts; then
-            echo "Starter exercise intentionally retains unimplemented methods."
-            exit 0
+          if [ "$result" -ne 1 ] || [ ! -s "$report" ]; then
+            exit "$result"
           fi
-          echo "Tests failed after the starter placeholders were removed."
-          exit "$result"
+          node - "$report" <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const { execFileSync } = require('node:child_process');
+          const assert = require('node:assert/strict');
+          // Owner-approved exception: only this unchanged public starter.
+          const baseline = {"engine.ts":"1cfe6d6172e258258408f79913cbaf1f4b4a1fc0","types.ts":"f7f68450c75a76cb5432f6424790281393992d4e","engine.test.ts":"5b09265e2bc1d57bb697439dcdc3a210733743ae","edge-rules.test.ts":"0f614de695b1440e61d6e5a4b2d8e39dc9e7b425"};
+          for (const [file, sha] of Object.entries(baseline)) {
+            assert.equal(execFileSync('git', ['hash-object', file], {encoding:'utf8'}).trim(), sha, 'Candidate contract changed: ' + file);
+          }
+          const report = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+          assert.equal(report.numRuntimeErrorTestSuites, 0);
+          assert.equal(report.numFailedTests, 24);
+          assert.equal(report.numPendingTests, 0);
+          assert.equal(report.numTodoTests, 0);
+          assert.equal(report.numFailedTestSuites, 2);
+          const expected = {'engine.test.ts':'Not implemented','edge-rules.test.ts':"Not implemented"};
+          const seen = new Set();
+          for (const suite of report.testResults) {
+            const file = path.relative(process.cwd(), suite.name);
+            if (Object.hasOwn(expected, file)) {
+              assert.equal(suite.assertionResults.length, 12, file);
+              for (const test of suite.assertionResults) {
+                assert.equal(test.status, 'failed', test.fullName);
+                assert.ok(test.failureMessages.some(message => message.includes(expected[file])), test.fullName);
+              }
+              seen.add(file);
+            } else {
+              assert.ok(suite.assertionResults.length > 0 && suite.assertionResults.every(test => test.status === 'passed'), 'Non-candidate suite did not pass: ' + file);
+            }
+          }
+          assert.equal(seen.size, 2);
+          console.log('Publication checks: non-candidate Jest suites PASS. Candidate starter: 24 known failures; not a candidate pass.');
+          NODE
