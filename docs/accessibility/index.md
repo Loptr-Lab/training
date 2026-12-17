@@ -10,4 +10,6 @@ Describe the barrier in relation to a task, then identify a capability or accomm
 | [Input and motor access](./input-motor.md) | Can tasks be completed with alternate input and reduced precision or repetition? |
 | [Cognitive and learning access](./cognitive-learning.md) | Can work be resumed, sequenced, checked, and understood without avoidable memory burden? |
 
+[Apply these skills through Accessible Playtesting & QA](../tracks/accessible-playtesting-qa.md).
+
 Reference this section from a career track. Do not duplicate the guidance inside every track.
