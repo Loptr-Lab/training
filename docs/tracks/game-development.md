@@ -4,6 +4,10 @@
 
 Implement and test game systems, use an engine and source control, create or integrate assets, profile performance, run playtests, and document production handoffs.
 
+## Accessible playtesting and QA
+
+[Practice inclusive game testing with the GameXcel pilot pathway](./accessible-playtesting-qa.md), from evidence and retesting to client value and paid-work preparation.
+
 ## Required capabilities
 
 - Compute and graphics appropriate to the chosen engine and target platform

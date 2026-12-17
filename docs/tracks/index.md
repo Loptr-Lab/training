@@ -8,6 +8,7 @@ Choose the work you want to do before comparing equipment. For every track, docu
 | --- | --- |
 | [Software development](./software-development.md) | Edit code, run tests, manage versions, collaborate. |
 | [Game development](./game-development.md) | Build and test interactive systems, assets, and levels. |
+| [Accessible Playtesting & QA](./accessible-playtesting-qa.md) | Practice inclusive game testing, reproducible feedback, paid tester readiness and business-value measurement. |
 | [Video](./video.md) | Capture, edit, review, caption, render, and deliver. |
 | [Audio](./audio.md) | Record, edit, mix, monitor, export, and archive. |
 | [Design](./design.md) | Research, compose, prototype, review, and export. |
