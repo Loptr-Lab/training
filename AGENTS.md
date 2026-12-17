@@ -19,6 +19,13 @@ Use the current contribution entry in README and the local contribution policy w
 record ideas as proposals, not automatic assignments. Identify exact source conflicts and
 preserve behavior; do not invent precedence or relax a hold.
 
+## Visual authority and layout contract
+
+- Read the [Loptr Lab Design Bible](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/main/docs/design/DESIGN_BIBLE.md) and [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md) before styling. Preserve Training's accessible palette and typography tokens in `docs/training.css`, including light/dark and enlarged text.
+- `docs/training.css` is this repository's single authoritative stylesheet. Do not add inline styles, embedded stylesheets, per-page CSS or duplicate override chains. Keep the shared gutter and shell aligned; text must fill its assigned content panel or grid column. Do not put a narrower max-width on general paragraphs, headings, featured content or sections inside an already bounded shell. Explicit reading/report layouts may retain an intentional measure if the whole reading container is aligned. Do not stretch forms, media or gameplay controls without a functional reason.
+- Inspect the parent layout and computed styles at representative desktop/tablet/mobile widths (including enlarged text); verify full panel use, no page-level horizontal overflow, focus, keyboard and screen-reader semantics. Physical iPad/Safari/VoiceOver acceptance remains tester work. Record what was actually tested.
+- The branded route is served from `Loptr-Lab/veiled-dominion-engine/training/`. Its `training/training.css` is a shared production asset intentionally preserved by `scripts/sync-training-site.py`, not an automatically synchronized copy. For shared styling changes, review the production asset and its Field Notes/Mayhem users separately. Verify the exact source SHA, rendered preview, and canonical production route through the existing publication procedure. Do not edit generated curriculum independently or claim a source merge publishes the branded site.
+
 ## Existing work
 
 Existing work: [navigation PR #52](https://github.com/Loptr-Lab/training/pull/52), [local library PR #55](https://github.com/Loptr-Lab/training/pull/55), [coordination issue #42](https://github.com/Loptr-Lab/training/issues/42). This entry creates no replacement pathway.
