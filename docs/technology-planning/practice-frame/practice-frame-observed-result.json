@@ -1,0 +1,52 @@
+{
+  "server": "Break This Build practice rig",
+  "transport": "local MCP stdio",
+  "tools_discovered": [
+    "inspect_practice_rig",
+    "animate_practice_weight_shift"
+  ],
+  "inspection": {
+    "blender": "4.3.2",
+    "bones": 19,
+    "controls": [
+      "CTRL_foot.L",
+      "CTRL_foot.R",
+      "CTRL_hips",
+      "CTRL_root"
+    ],
+    "weighted_meshes": 20,
+    "ik_chains": [
+      "shin.L",
+      "shin.R"
+    ]
+  },
+  "out_of_range_rejected": true,
+  "animation": {
+    "blender": "4.3.2",
+    "bones": 19,
+    "controls": [
+      "CTRL_foot.L",
+      "CTRL_foot.R",
+      "CTRL_hips",
+      "CTRL_root"
+    ],
+    "weighted_meshes": 20,
+    "ik_chains": [
+      "shin.L",
+      "shin.R"
+    ],
+    "frames_checked": 33,
+    "fps": 16,
+    "hips_horizontal_travel_cm": 15.0,
+    "max_foot_control_drift_mm": 0.0,
+    "max_ik_ankle_target_error_mm": 0.0007,
+    "returns_to_neutral": true,
+    "base_sha256_unchanged": true,
+    "reopened_editable_file": "Practice-Frame-Rig.blend"
+  },
+  "not_tested": [
+    "Unreal Editor",
+    "Epic Greystone",
+    "physical iPad/VoiceOver"
+  ]
+}
