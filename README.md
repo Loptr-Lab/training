@@ -31,6 +31,7 @@ The [guide homepage](./docs/index.html) is the canonical orientation page. It as
 
 | Go to | Use it to |
 | --- | --- |
+| [Break This Build 2027: start where you are](./docs/independent-work.html#break-this-build-2027) | Start free with what you have, build evidence for paid work, and plan around benefits and equipment needs. |
 | [The Threshold introductory fit class](./docs/threshold-fit.html) | Required reading and mutual-fit preparation before scoped collaboration. |
 | [Independent-work pathway](./docs/independent-work.html) | Choose project contributions, paid client work or self-employment preparation. |
 | [Career tracks](./docs/tracks/index.md) | Start with the work you want to do. |
