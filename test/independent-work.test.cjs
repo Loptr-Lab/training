@@ -63,3 +63,20 @@ test('Break This Build starts at the existing free onboarding route and links to
   assert(equipment.includes('../training.css?v=20261105-brand'));
   assert(!/<form\b|<iframe\b|<style\b|\sstyle=/.test(equipment));
 });
+test('the Practice Frame lesson links to the verified original rig and its limits',()=>{
+  const equipment=read('docs/technology-planning/development-environment.html');
+  const p='docs/technology-planning/practice-frame/';
+  const report=JSON.parse(read(p+'practice-frame-observed-result.json'));
+  assert(html.includes('development-environment.html#mcp-blender-proof'));
+  assert(equipment.includes('id="mcp-ipad-next-test"'));
+  assert(equipment.includes('Silent clip, about two seconds.'));
+  assert.match(equipment,/<video controls preload="none"/);
+  assert.doesNotMatch(equipment,/<video[^>]*\bautoplay\b/);
+  assert.equal(report.animation.bones,19);
+  assert.equal(report.animation.frames_checked,33);
+  assert.equal(report.animation.hips_horizontal_travel_cm,15);
+  assert.equal(report.animation.max_foot_control_drift_mm,0);
+  assert.equal(report.animation.base_sha256_unchanged,true);
+  for(const boundary of ['Unreal Editor','Epic Greystone','physical iPad/VoiceOver'])assert(report.not_tested.includes(boundary));
+  for(const f of ['practice-frame-rig.blend','practice-frame-weight-shift.mp4'])assert(fs.statSync(path.join(root,p+f)).size>1000);
+});
