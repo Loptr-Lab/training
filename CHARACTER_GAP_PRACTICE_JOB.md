@@ -20,12 +20,23 @@ The learner picks **one** role and **one** missing item. A project lead supplies
 ## The simulation
 
 1. **Onboard (10 minutes).** Read the brief and baseline; choose one role. Confirm what is already decided, what you are allowed to use, and one completion test.
-2. **Work (25 minutes).** Close one gap. At the midpoint write three lines: done, blocked, next. If the device or permissions block you, switch to a text/placeholder proof or report a hold.
+2. **Work (25 minutes).** Close one gap. Try the workflow check below on one small step. At a natural stopping point write three lines: done, blocked, next. If the device or permissions block you, switch to a text/placeholder proof or report a hold.
 3. **Verify (10 minutes).** Run the agreed check, or write the steps another person can run. Separate observation from assumptions. Say explicitly if device, accessibility, or rig behavior was not tested.
 4. **Handoff (10 minutes).** Submit the character gap artifact with its baseline link, new work, result or planned test, rights/credits for new materials, and what still needs a decision.
 5. **Present (5 minutes).** Imagine a manager has one minute. Give them: **assigned gap → what changed → evidence → limit → next decision**. Use one frame or a text equivalent. This is practice explaining your work, not a job interview.
 
-The full pass is capped at **60 active minutes**, with an illustrative two-day delivery window. Pause or split sessions as needed. A learner working alone can simulate the check-in. Do not require overtime, extra polish, a real public upload, or a personal disclosure.
+Budget **up to 60 minutes of active practice** across an illustrative two-day window. These are planning estimates, not speed requirements. Pause, split the work, or narrow the assignment with the lead; never rush past an access or quality check. A learner working alone can simulate the check-in. Do not require overtime, extra polish, a real public upload, or a personal disclosure.
+
+## Workflow check: Make the tool earn its place
+
+**Measure the friction in the workflow, not the speed of the person.** Start with the device, input method and accessibility tools you already use. Your usual accommodations stay on in both versions. No purchase, AI account, screen recording, stopwatch, or disclosure is required.
+
+1. **Find one snag.** On the same small job, compare your usual method with one change: a template, a keyboard shortcut, dictation, an approved AI helper, or a simpler tool. If the current method is inaccessible, describe the barrier; do not make yourself struggle through it for a baseline.
+2. **Count what the tool costs and saves.** Use any observable measure: fewer repeated entries, fewer context switches, easier corrections, fewer errors, or easier recovery after a pause. Include setup, checking, cleanup and rework. Use a rough time estimate only if it's useful to you; never report it as a performance score.
+3. **Keep the quality test the same.** Can a teammate use the result? Does it work with your chosen input? Verify the tool's output and keep a manual or accessible fallback. If the tool adds effort, blocks access, or weakens the result, reject it or ask the lead to fix the workflow. Use dummy or approved data in any external tool.
+4. **Add one line to the handoff.** “The snag was __. I tried __. I kept, changed, or dropped it because __.” If neither method can work on the available setup, name the blocker and what the team needs to change. Do not score the barrier as a learner deficit.
+
+**Example:** A keyboard-friendly QA template removes four repeated entries. The learner checks the resulting note and a teammate can still repeat the test. Keep the template. If it saves typing but drops the expected result, fix it or go back. Either decision can show good judgment. This is an illustration, not a measured productivity claim.
 
 ## What happens after you submit
 
@@ -36,7 +47,7 @@ Use this same rubric before and after. Give each row **2 = demonstrated**, **1 =
 | Criterion | Evidence for a 2 |
 | --- | --- |
 | Scope and continuity | Names the inherited baseline and closes the assigned gap without redoing it or rewriting canon. |
-| Design and usefulness | Shows a concrete character choice or usable production change; explains why it serves the assigned scene. |
+| Design and usefulness | Shows a concrete character choice or usable production change; explains why it serves the assigned scene. Gives evidence for keeping, adapting, or rejecting a tool (or reports the workflow blocker). No points for speed, unaided work, or using AI. |
 | Verification and access | Includes one reproducible check and the actual outcome, or for a concept-only brief an agreed, runnable acceptance plan marked not run. Does not overclaim device or rig results. |
 | Rights and handoff | Credits new material, states what can be shared, and tells a teammate what remains open and what to decide. |
 
@@ -54,7 +65,7 @@ Keep the four rubric scores above, with one example or missing proof per score. 
 | --- | --- | --- |
 | **Not observed** | This submission did not test the skill. This is not a failing score. | Choose a small assignment that shows it. |
 | **Learning** | Shows the idea with a template or help; the handoff is incomplete or cannot yet be repeated. | Complete the missing step and retest with support. |
-| **Independent on this task** | Meets the scoped brief and provides enough evidence for someone else to repeat the work. | Repeat it in a different scene or with a new constraint. |
+| **Independent on this task** | Meets the scoped brief and provides enough evidence for someone else to repeat the work. Using chosen tools or accommodations does not lower this level. | Repeat it in a different scene or with a new constraint. |
 | **Team handoff demonstrated** | Another person reproduced the handoff or acted on it, and the learner documented a revision in response. | Try the same responsibility in a second team setting. One simulation does not establish seniority. |
 
 Different skills can land in different places. Mark what was not tested, the reviewer’s confidence and why, and what actually changed after a revision. Keep the original scorecard so the learner can compare improvement.
@@ -71,7 +82,7 @@ Recommend one closest title and one adjacent title **only if the artifact suppor
 
 ### Return one plan, not a pile of homework
 
-**Report fields:** submission and assignment scope; four scores with cited evidence; skill levels and untested areas; closest and adjacent title with the duty match; one priority improvement and a measurable finish line; two networking choices; one optional portfolio/content piece; privacy and rights note; re-review date or learner-chosen next check.
+**Report fields:** submission and assignment scope; four scores with cited evidence; one workflow recommendation (keep, change, remove or ask the team to fix a barrier); skill levels and untested areas; closest and adjacent title with the duty match; one priority improvement and a measurable finish line; two networking choices; one optional portfolio/content piece; privacy and rights note; re-review date or learner-chosen next check.
 
 - **One practice step:** State the artifact, time box and test. Example: in 15 minutes, add start state, expected cue and observed result so another person can repeat the test. Mark checks you cannot perform.
 - **Two networking options:** (1) Ask one peer or trusted mentor for a bounded five-minute check of that specific artifact. (2) Read a role profile or one public post by someone in the target discipline; ask one question about a concrete duty in a space where feedback is invited. No tag-spam, no implied referrals, and no outreach sent on the learner’s behalf. A written/private option is always valid.
