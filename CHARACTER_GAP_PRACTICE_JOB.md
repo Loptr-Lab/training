@@ -42,6 +42,43 @@ Use this same rubric before and after. Give each row **2 = demonstrated**, **1 =
 
 The returned evaluation shows the four scores, a specific observation for each, one highest-value revision, and whether the evidence is ready for a portfolio case study or needs a hold. A learner may revise once and compare the two scorecards. Provide a short portfolio caption in the learner’s voice: **what I inherited, what I changed, how I tested it, and what I’d do next.** They decide whether to publish it. Use a private self-review if no facilitator is available. No official credential, employment judgment, or studio product approval is implied.
 
+## Learner report: skill level, roles to explore, and a next-step plan
+
+Return one private report after the submission. It is for the learner, not a hiring screen. Retain or share it only at their direction. Judge the **work shown in this assignment**. A title is a search term to investigate, not a credential, offer, salary promise, or declaration of industry seniority.
+
+### Use a scale the learner can see before starting
+
+Keep the four rubric scores above, with one example or missing proof per score. Do **not** convert the total into a job level. Report the following level **by demonstrated skill**, including the strongest proof and the smallest next proof:
+
+| Level | What earned this label | What comes next |
+| --- | --- | --- |
+| **Not observed** | This submission did not test the skill. This is not a failing score. | Choose a small assignment that shows it. |
+| **Learning** | Shows the idea with a template or help; the handoff is incomplete or cannot yet be repeated. | Complete the missing step and retest with support. |
+| **Independent on this task** | Meets the scoped brief and provides enough evidence for someone else to repeat the work. | Repeat it in a different scene or with a new constraint. |
+| **Team handoff demonstrated** | Another person reproduced the handoff or acted on it, and the learner documented a revision in response. | Try the same responsibility in a second team setting. One simulation does not establish seniority. |
+
+Different skills can land in different places. Mark what was not tested, the reviewer’s confidence and why, and what actually changed after a revision. Keep the original scorecard so the learner can compare improvement.
+
+### Give the learner roles worth researching
+
+Recommend one closest title and one adjacent title **only if the artifact supports the comparison**. Include a specific duty the submission demonstrates and a duty that remains unproven. Ask the learner to compare the responsibilities in two real listings or role profiles; titles vary by studio and location.
+
+- **Narrative:** Games writer or junior narrative designer. A source-linked choice scene can demonstrate writing and continuity. Branch implementation or testing is separate. See [ScreenSkills games writer](https://www.screenskills.com/job-profiles/browse/games/design/writer-games/).
+- **Visual design:** Junior concept artist or character-design assistant as search terms. A readable expression or gesture sheet can show development thinking. It does not establish 3D production or rigging. See [ScreenSkills concept artist](https://www.screenskills.com/job-profiles/browse/games/art/concept-artist-games).
+- **Technical art:** Technical art assistant or junior technical artist as search terms **when** import, deformation or engine troubleshooting is evidenced. An illustration by itself does not support that finding. See [ScreenSkills technical artist](https://www.screenskills.com/job-profiles/browse/games/technical-art/technical-artist/).
+- **QA:** Games tester or QA technician. A repeatable reproduction note and a verification pass support the comparison; native assistive-tech expertise needs separate evidence. See [ScreenSkills games tester](https://www.screenskills.com/job-profiles/browse/games/quality-assurance/games-tester/).
+- **Production:** Production assistant or production coordinator as search terms. One scoped ticket can demonstrate a planned handoff; coordinating actual people, dependencies and revisions has to be observed separately. Use the [independent-work pathway](docs/independent-work.html) to compare responsibilities and select a second proof.
+
+### Return one plan, not a pile of homework
+
+**Report fields:** submission and assignment scope; four scores with cited evidence; skill levels and untested areas; closest and adjacent title with the duty match; one priority improvement and a measurable finish line; two networking choices; one optional portfolio/content piece; privacy and rights note; re-review date or learner-chosen next check.
+
+- **One practice step:** State the artifact, time box and test. Example: in 15 minutes, add start state, expected cue and observed result so another person can repeat the test. Mark checks you cannot perform.
+- **Two networking options:** (1) Ask one peer or trusted mentor for a bounded five-minute check of that specific artifact. (2) Read a role profile or one public post by someone in the target discipline; ask one question about a concrete duty in a space where feedback is invited. No tag-spam, no implied referrals, and no outreach sent on the learner’s behalf. A written/private option is always valid.
+- **One content option:** Make a one-image before/after, a 30–60-second captioned process clip, **or** a text-only case note. Use the same structure: constraint → what I changed → what I verified → what I would test next. Keep the original local. Share only original or cleared material with permission; no asset source files, private notes, credentials, or identifiable tester data. Posting is optional and does not affect the rating.
+
+**Example report, not a real learner:** An original paper character cue came with three reproducible steps and an honest desktop sound-off self-check, but no independent tester. Example scores: scope 2, usefulness 2, verification/access 1 (the brief asked for an independent repeat), rights/handoff 2. The evidence supports **independent on this task** for scoping and writing a test; **team handoff not yet demonstrated**; native VoiceOver **not observed**. First title to research: **games tester / QA technician**. Adjacent title to explore: **accessibility QA assistant**, after building a tested access example and comparing actual role requirements. Next: ask one consenting peer to repeat the three steps without coaching and record where they diverge. Turn the difference into a private one-image or text case note. Re-review that specific gap, not the entire character.
+
 ## Rights gate
 
 Epic’s [original release](https://www.unrealengine.com/paragon) concerns Paragon content for Unreal Engine projects. Check each exact Fab listing and the terms of the acquisition before importing, adapting, recording, or sharing any asset. Availability is not an entitlement or a source redistribution license. No third-party asset files, protected branding, or copied lore in the public portfolio output. Use citations and original diagrams or a permitted presentation export instead; if a release right is uncertain, hold and keep the sample private. [Training’s license](LICENSE.md) does not clear Epic content. Playtesting remains optional, consent-based, and not a native accessibility certification.
