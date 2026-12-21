@@ -32,6 +32,20 @@ Record date, URL/build, actual OS/browser, input and assistive technology if use
 
 **Exercise:** complete three test cases and one actionable observation, or a documented pass with limitations. You can practice independently without enrolling in a live test.
 
+### Sketchbook practice: when helping takes away a turn
+
+Keep Rebirth’s established identity, relationships and playable rules intact. The gap is evidence: can a first-time player understand, before committing, what Rebirth’s move will do to an ally? Assess one warning, not the whole kit. Do not redesign the character, rebalance the aura, or write new canon.
+
+**Start with the evidence.** The ordinary local opening D2 to D3 can immediately trigger The Fall: five friendly pieces become Veiled. That is a documented prototype outcome, not a report from a player. For the text-only route, use the local table baseline’s documented opening and compare it with the walkthrough that earns and spends a Boon. These are different starting histories; do not treat them as a controlled comparison. Read the [local table baseline](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/7f6960788a8567f22eed359bde1818ff0efdffea/local/README.md) and the [Sketchbook’s existing-character handoff](https://github.com/ibloud/character-training/blob/training/character-sketchbook/CHARACTER-SKETCHBOOK.md#existing-character-submit-the-gap-not-the-baseline).
+
+**One deliverable.** Produce one private, portfolio-ready character-kit insert in plain text or Markdown. Link the source revision; identify one existing cue; record your prediction before revealing the outcome; and compare it with the source or the result you actually observed. Note who was affected, one legal alternative and its cost. If the cue failed, propose one better line. If it worked, preserve it and document one limitation. You may use the documented example without running the build; mark it “source reviewed; runtime not tested.”
+
+**Time and access.** Allow 20 minutes if useful: 5 to read, 10 to write, and 5 to check. Breaks, extra time and text-only work are fine; speed is not scored. No purchase, login, download, public post or third-party assets are required.
+
+**Review standard.** Ready for review when the affected piece, alternative and cost match the linked example; the cue makes sense without color or sound; and a reviewer can repeat the check from the linked revision. Otherwise mark “revision needed” with one concrete next edit. If a test was not run, mark it explicitly; do not infer human comprehension or accessibility from a source read or a machine check.
+
+Share only when you choose, with no personal records, third-party imagery or private production material. This is voluntary practice, not a job or a GameXcel session. A commissioned native VoiceOver check is separate paid work. ATmosphere launch and player-owned save/resume are game milestones, not required for this practice.
+
 ## 4 · Report and verify like a professional
 
 Use this report template for each finding:
