@@ -8,7 +8,7 @@ Accessibility is an investment. Lived experience is expertise.
 
 **[GameXcel](https://gamexcel.gg/) — Founding Studio pilot support**
 
-GameXcel has offered Loptr Lab a complimentary playtest and results report through its Founding Studio initiative. Our proposed first game is [Veiled Dominion: DUET](https://duet.loptrlab.com/). Use GameXcel's existing recruitment, feedback and analysis workflow, with technical findings reviewed in GitHub. Coordinate the date, announcement and approved brand assets with GameXcel before publishing the test. Activation, tester pay, report reuse and further collaboration terms are not yet verified. No private offer terms or correspondence are published here.
+GameXcel has offered Loptr Lab a complimentary playtest and results report through its Founding Studio initiative. Open [DUET](https://duet.loptrlab.com/) as the separate guest practice demo. The planned coordinated playtest target is Veiled Dominion after its player-owned save/resume and launcher path are verified. Use GameXcel's existing recruitment, feedback and analysis workflow, with technical findings reviewed in GitHub. Coordinate the date, announcement and approved brand assets with GameXcel before publishing the test. Activation, tester pay, report reuse and further collaboration terms are not yet verified. No private offer terms or correspondence are published here.
 
 The learning path is free to access and does not require a GameXcel account. A platform gift is not tester compensation, and the curriculum is not a GameXcel credential or a guarantee of paid assignments.
 
@@ -36,13 +36,22 @@ Record date, URL/build, actual OS/browser, input and assistive technology if use
 
 Keep Rebirth’s established identity, relationships and playable rules intact. The gap is evidence: can a first-time player understand, before committing, what Rebirth’s move will do to an ally? Assess one warning, not the whole kit. Do not redesign the character, rebalance the aura, or write new canon.
 
-**Start with the evidence.** The ordinary local opening D2 to D3 can immediately trigger The Fall: five friendly pieces become Veiled. That is a documented prototype outcome, not a report from a player. For the text-only route, use the local table baseline’s documented opening and compare it with the walkthrough that earns and spends a Boon. These are different starting histories; do not treat them as a controlled comparison. Read the [local table baseline](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/7f6960788a8567f22eed359bde1818ff0efdffea/local/README.md) and the [Sketchbook’s existing-character handoff](https://github.com/ibloud/character-training/blob/training/character-sketchbook/CHARACTER-SKETCHBOOK.md#existing-character-submit-the-gap-not-the-baseline).
+**Start with the evidence.** The ordinary local opening D2 to D3 can immediately trigger The Fall: five friendly pieces become Veiled. That is a documented prototype outcome, not a report from a player. The local lesson is a different starting position, after an ally was already sacrificed to earn one Boon. Rebirth is on E4; G4 is in Sanctuary and G6 is outside it. Compare E4 to F5, E4 to F4, and E4 to F5 with the Boon. These are three choices from the same lesson position, not a rewrite of the standard opening. See the [scene handoff](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/d68e3ae2e08194cbf5a54981e6ae4506c41ff547/docs/design/FIRST_LESSON_RESTRAINT.md) and the [local lesson walkthrough](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/d68e3ae2e08194cbf5a54981e6ae4506c41ff547/local/README.md#presence-is-a-burden). Read the [local table baseline](https://github.com/Loptr-Lab/veiled-dominion-engine/blob/7f6960788a8567f22eed359bde1818ff0efdffea/local/README.md) and the [Sketchbook’s existing-character handoff](https://github.com/ibloud/character-training/blob/training/character-sketchbook/CHARACTER-SKETCHBOOK.md#existing-character-submit-the-gap-not-the-baseline).
 
-**One deliverable.** Produce one private, portfolio-ready character-kit insert in plain text or Markdown. Link the source revision; identify one existing cue; record your prediction before revealing the outcome; and compare it with the source or the result you actually observed. Note who was affected, one legal alternative and its cost. If the cue failed, propose one better line. If it worked, preserve it and document one limitation. You may use the documented example without running the build; mark it “source reviewed; runtime not tested.”
+Read the local table walkthrough for keyboard instructions; on the text-only route, write your prediction first, then open the reveal to check the documented result.
+
+<details>
+<summary>Reveal the three documented outcomes</summary>
+
+E4 to F5 Veils G6 but not G4; the Boon remains. E4 to F4 leaves G6 outside the aura and G4 protected; the Boon remains. Spending the Boon on E4 to F5 leaves neither ally Veiled; the Boon is spent.
+
+</details>
+
+**One deliverable.** Produce one private, portfolio-ready character-kit insert in plain text or Markdown. Link the fixture revision; identify one existing cue; record your prediction before revealing the outcome; and compare it with the source or the result you actually observed. Note who was affected, one legal alternative and its cost. If the cue failed, propose one better line. If it worked, preserve it and document one limitation. You may use the text fixture without running the build; mark it “source reviewed; runtime not tested.”
 
 **Time and access.** Allow 20 minutes if useful: 5 to read, 10 to write, and 5 to check. Breaks, extra time and text-only work are fine; speed is not scored. No purchase, login, download, public post or third-party assets are required.
 
-**Review standard.** Ready for review when the affected piece, alternative and cost match the linked example; the cue makes sense without color or sound; and a reviewer can repeat the check from the linked revision. Otherwise mark “revision needed” with one concrete next edit. If a test was not run, mark it explicitly; do not infer human comprehension or accessibility from a source read or a machine check.
+**Review standard.** Ready for review when the affected piece, alternative and cost match the fixture; the cue makes sense without color or sound; and a reviewer can repeat the check from the linked revision. Otherwise mark “revision needed” with one concrete next edit. If a test was not run, mark it explicitly; do not infer human comprehension or accessibility from a source read or a machine check.
 
 Share only when you choose, with no personal records, third-party imagery or private production material. This is voluntary practice, not a job or a GameXcel session. A commissioned native VoiceOver check is separate paid work. ATmosphere launch and player-owned save/resume are game milestones, not required for this practice.
 
