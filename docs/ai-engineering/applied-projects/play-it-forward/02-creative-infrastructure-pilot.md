@@ -41,6 +41,7 @@ Use the existing music-learning routes for one bounded creative-infrastructure t
 - [Learn a Cover — self-paced cover practice](https://loptr-lab.github.io/pay-it-forward/music/learn-a-cover/) — Choose a song and use an authorized arrangement; the existing page explains Synthesia keyboard practice.
 - [Johnson — music production tutor](https://ibloud.github.io/tarantula-clone-hero/tutor.html) — Explore rhythm, vocal delivery and arrangement through original exercises; the expanded production studio is under review.
 - [Original music and code exercise](https://ibloud.github.io/ren-tap-tap-revenge/lesson.html) — Change one musical variable and describe the effect; timed play is optional.
+- [Rhythm and preservation](../../../tracks/audio.md#rhythm-and-preservation) — Compare original groove choices, document sample rights, preserve a clean master and examine fair royalty accounting.
 - [Proposed Songcode music-as-code pilot](https://github.com/ibloud/tarantula-clone-hero/pull/7) — Review the optional test proposal; no established integration or confirmed partnership.
 
 Record which route was available, what changed musically, and whether the learner can explain the change. Do not infer artist approval or research outcomes from participation.
