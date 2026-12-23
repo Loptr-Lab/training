@@ -56,6 +56,10 @@ Magenta Muraca’s free online workshop, “Don’t Just Draw Characters. Design
 
 Our suggested practice is simple: choose an original character and write one question about what its design communicates. After the session, revise one choice and explain why. Keep both versions in your review record. This is Loptr Lab’s exercise; individual critique is not promised by the workshop description.
 
+## Proposed learning access and revenue path
+
+[Learn openly. Pay for specialist work.](learning-access-model.md) describes how we would retain free foundations, charge for clearly scoped specialist work and keep direct music sales separate from sync licensing. No paid enrollment is open.
+
 ## Take a look, then choose one task
 
 [Explore Training](index.html), try one exercise and leave with something you can explain. If you later seek a class, mentor or cohort, you will have a clearer question and an example of your work to discuss. Learning alongside others can help; the value becomes visible in the work, feedback and relationships you actually develop.
