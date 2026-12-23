@@ -142,3 +142,15 @@ select{max-width:100%}
 .training-home-grid .checks{grid-template-columns:minmax(0,1fr)}
 @media(min-width:48rem){.training-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
 :root[data-text-size=largest] .training-home-grid{grid-template-columns:minmax(0,1fr)}
+
+/* Editorial reading only: canonical Training articles, without changing the
+   shared body token, navigation, controls, homepage, or other brand consumers.
+   Device text and the existing Large/Largest settings remain additive. */
+:root:has(link[rel=canonical][href^="https://loptrlab.com/training/"]) body:not(.legal-report,.resource-finder):not(:has(.training-home-grid)) .masthead h1{
+ font-size:clamp(calc(var(--reading-size)*1.7778),calc(var(--reading-size)*1.3 + 1.5vw),calc(var(--reading-size)*2.6667));
+ line-height:1.2;
+}
+:root:has(link[rel=canonical][href^="https://loptrlab.com/training/"]) body:not(.legal-report,.resource-finder) main:not(.training-home-grid) :is(p,li,dt,dd,th,td,blockquote):not(:where(nav *,form *, .actions *, .display-settings *, .eyebrow,.panel-head,.lead,.subtitle,.button,:has(>.button))){
+ font-size:max(1.25rem,var(--reading-size));
+ line-height:1.7;
+}
