@@ -15,6 +15,10 @@ Record, edit, arrange, mix, monitor, collaborate, export, document rights and ve
 
 Separate recording, editing, mixing, live, and mobile requirements. Minimum specifications must be demonstrated against a representative session. Preferred items require a task or accessibility justification, not an assumption that more expensive equipment is automatically vocationally necessary.
 
+## Compose for picture and play
+
+[Musical composition sketchbook and CTRL Camp reading desk](composition-sketchbook.md) — study verse, groove, cue briefs, original production, and rights-aware sync pathways. No paid membership or generated music required.
+
 ## Rhythm and preservation
 
 **Practice goal:** Make a short original beat and spoken phrase, compare timing choices, preserve the session, and explain why real listener support matters. Start with the equipment you already have; buying a vintage sampler is not part of this exercise.
