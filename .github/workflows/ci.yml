@@ -18,6 +18,10 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run typecheck
+      - name: Verify static Training learning navigation and shared stylesheet
+        run: |
+          node scripts/training-learning-layout.cjs --check
+          node --test test/training-learning-layout.test.cjs
       - name: Validate Threshold reader against canonical reading list
         run: |
           node scripts/build-threshold.cjs --check
