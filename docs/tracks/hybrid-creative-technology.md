@@ -15,6 +15,37 @@ Combine code, interactive media, audio, video, design, automation, documentation
 
 Map the workflow stage by stage. Do not simply combine the preferred specifications from every other track. Identify the real concurrency, bottlenecks, handoffs, and accessible fallback paths, then test a representative end-to-end project.
 
+## Live Visuals & Event Production — Festival VJ specialization
+
+**Start here: a free, local 30-second rehearsal.** A VJ (visual jockey) prepares and cues live imagery for a performance. This specialization connects visual storytelling, rhythm, real-time graphics, show control and event logistics. It is an optional learning pathway, not a festival booking, job offer, production credential or commercial-use license.
+
+### Choose your tools by task, not price
+
+- **iPad / browser first — [Hydra editor](https://hydra.ojack.xyz/) and [official documentation](https://github.com/hydra-synth/hydra-docs).** Learn how a generator, transform and output form a visual patch. Hydra's publisher describes mobile browser use; actual Safari/WebGL performance, touch editing and VoiceOver are unverified. No installation is required for the browser path. Keep microphone, camera, networking and screen sharing off; use only your original shapes and manual cues. If the editor is inaccessible or the device stalls, make three still panels or a labeled cue diagram instead. Do not spend credits or buy hardware.
+- **Desktop real-time systems — [TouchDesigner 100 Fundamentals](https://learn.derivative.ca/courses/100-fundamentals/).** Begin with operators and connections, then channel control and rendering; diagram a source → effect → output network. [Non-Commercial licensing](https://docs.derivative.ca/TouchDesigner_Non-Commercial) is for unpaid personal/learning use only; desktop installation and a license key may be required. No paid show is authorized.
+- **Desktop show control — [Resolume Avenue vs Arena and demo](https://resolume.com/support/en/avenue-arena-difference).** Learn clips, layers, composition and cues; Arena adds advanced mapping and edge blending. The demo is for evaluation; it may include watermarks/audio reminders. Map three virtual surfaces on paper before attempting physical output. No purchase or show use required.
+- **Desktop real-time VFX — [Notch Essentials](https://manual.notch.one/2026.1/en/docs/learning/courses/essentials/) and [downloads/requirements](https://www.notch.one/downloads).** Study node-based effects, composition and export to media servers. Current Notch requires a supported Windows x64 computer and discrete GPU; legacy versions have different requirements. Account, license, hardware and export availability need checking. A node diagram is sufficient to begin.
+
+These are publisher resources reviewed 25 December 2026; external apps, course completion, device accessibility, prices, and live performance have not been tested independently. Use the existing tool you have or the no-software option; no enrollment is required.
+
+### Practice: Gods of Mayhem — 30 seconds, three virtual panels
+
+Use original geometric shapes, an original still, or an approved, rights-cleared Mayhem asset with its documented scope. No film footage, unlicensed music, artist likeness, or third-party samples. Silence is a valid soundtrack; if using audio, use your own or documented cleared material. The panels are a desktop/iPad sketch of left, center and right screens, not a physical output map. Make the essential information available in text as well.
+
+1. **00–10 seconds · Arrival:** left panel establishes space, center displays “Welcome to the Revolution,” right remains still. Cue: READY → GO.
+2. **10–20 seconds · Choice:** center retains legible text, left and right use one gentle composition change or still substitution. Cue: CHANGE; a manual tap or written time marker is enough.
+3. **20–30 seconds · Return:** all three settle to stills; center reads “Play It Forward.” Cue: HOLD → END, then a readable neutral fallback card.
+
+Save a cue sheet with cue/time, panel, asset source/license, visible action, text description, operator action and fallback. Name each source and output explicitly. Rehearse the full 30 seconds twice; on rehearsal two deliberately skip a cue, use HOLD or the still fallback, and resume without restarting the whole show. Record what happened, not a claim that a festival rig worked.
+
+**Accessibility and safety gates:** no flashing, strobe, rapid high-contrast changes or motion-only information; use high-contrast text, still/low-motion alternatives, text cue labels, manual stop and neutral fallback. No autoplay or audio dependency. Keep the local screen preview separate from the venue feed. A qualified venue technician must verify actual LED processors/projectors, signal routes, resolution, refresh, synchronization, safe power, rigging, emergency procedures and accessibility in the real venue; do not connect or alter stage hardware for this exercise. A desktop preview does not prove physical stage readiness.
+
+### Review, transfer and resume
+
+Use the existing [creative-production review record](creative-production-review.md) and [UTS video criteria](https://educationexpress.uts.edu.au/collections/using-video-for-assessment/resources/video-assessment-criteria-categories/) for planning, audience/context, visual/audio design, accessibility, technical decisions and integrity; use the original qualitative criteria, not invented grades. Save both rehearsal versions, editable patch/diagram, still or clip, written cue sheet, source/rights log, tool/version and safety/fallback observations. Note whether you made still panels or actual moving output. Record one change after review. Save locally in Files or your usual workspace (no account required); reopen to confirm your last completed cue and resume there. Share only the permissions-cleared evidence through the [existing PIXIE evidence workflow](../pixie-contributors.html#work-to-evidence), if desired.
+
+Transfer the same cue sheet, asset IDs, timing, fallback and version-control discipline into motion graphics, game cinematics, streaming/broadcast, projection design or event production. A diagram demonstrates planning; a recorded simulation demonstrates desktop operation; only qualified on-site assessment demonstrates physical production readiness. Paid production, venue safety sign-off and any external licenses are separate from this learning exercise.
+
 ## Optional resource: AT Toolbox — Learn AT Protocol with Apple Shortcuts
 
 **Category:** AT Protocol / Apple Shortcuts / No-Code Automation. **Level:** Beginner to intermediate. Recommended for learners interested in open networks, digital identity, account portability, and no-code automation.
