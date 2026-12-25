@@ -154,3 +154,64 @@ select{max-width:100%}
  font-size:max(1.25rem,var(--reading-size));
  line-height:1.7;
 }
+
+/* Training learner journey (Material 3 roles, Loptr Lab palette).
+   Shared with the branded engine publication; data-training-learning scopes every
+   rule to teaching pages, and must never affect Mayhem, Field Notes or Keeper.
+   The high-emphasis action uses neutral inverse colors; gold remains an accent. */
+body[data-training-learning]{font-size:max(1.25rem,var(--reading-size));line-height:1.7}
+body[data-training-learning] .learning-nav{width:min(calc(100% - 2 * var(--gutter)),72rem);margin-inline:auto;display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .8rem;border-bottom:1px solid var(--line);padding:.65rem 0}
+body[data-training-learning] .learning-nav-desktop{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .8rem}
+body[data-training-learning] .learning-nav-mobile{display:none;width:100%}
+body[data-training-learning] .learning-nav-mobile summary{min-height:3rem;display:list-item;align-content:center;cursor:pointer;color:var(--the-light);font-weight:650;padding:.5rem .6rem}
+body[data-training-learning] .learning-nav-mobile-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:.35rem}
+body[data-training-learning] .learning-nav a{min-height:3rem;display:inline-flex;align-items:center;padding:.45rem .6rem;max-width:100%;font:600 max(1.125rem,var(--reading-size))/1.4 var(--font-main);text-decoration:none;border-radius:.4rem;overflow-wrap:anywhere}
+body[data-training-learning] .learning-nav a[aria-current=page]{background:var(--surface);border-bottom:2px solid var(--the-light);color:var(--text-primary)}
+body[data-training-learning] .learning-nav a:hover{text-decoration:underline}
+body[data-training-learning] .masthead{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-block:1.25rem 1.5rem}
+body[data-training-learning] .masthead>*{min-width:0;max-width:100%}
+body[data-training-learning] .masthead .display-settings{order:0;width:min(100%,23rem);margin:0 0 .75rem auto}
+body[data-training-learning] .masthead .display-settings summary{min-height:3rem;align-content:center}
+body[data-training-learning] .masthead .serial{order:1}
+body[data-training-learning] .masthead h1{order:2;font-size:clamp(calc(max(1.25rem,var(--reading-size))*1.6),4.4vw,calc(max(1.25rem,var(--reading-size))*2.4));line-height:1.2;letter-spacing:normal}
+body[data-training-learning] .masthead .subtitle{order:3;font-size:max(1.25rem,var(--reading-size));line-height:1.7}
+body[data-training-learning] .masthead :is(.pathway-hero,.pathway-introduction){display:block;min-width:0}
+body[data-training-learning] .masthead :is(nav.actions,.home-routes){order:5;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:.65rem;margin:0}
+body[data-training-learning] .masthead .button{display:inline-flex;width:auto;max-width:100%;justify-content:center}
+body[data-training-learning] .learning-home-masthead .learning-home-intro{max-width:72rem}
+body[data-training-learning] .learning-home-masthead .learning-home-intro .actions{margin-top:.65rem}
+body[data-training-learning] main :is(p,li,dt,dd,blockquote,th,td):not(:where(nav *,form *,.actions *,.display-settings *,.eyebrow,.serial,.panel-head,.button,:has(>.button))){font-size:max(1.25rem,var(--reading-size));line-height:1.7}
+body[data-training-learning] .learning-home :is(h2,h3), body[data-training-learning] .learning-track-grid strong{letter-spacing:normal}
+body[data-training-learning] .learning-home h2{font-size:clamp(1.65em,3vw,2em);line-height:1.25}
+body[data-training-learning] .learning-home .learning-card-grid h2{font-size:clamp(1.25em,2vw,1.5em)}
+body[data-training-learning] .learner-primary{display:inline-flex;min-height:3rem;align-items:center;font-weight:700;background:var(--text-primary);color:var(--void);border-color:var(--text-primary)}
+body[data-training-learning] .learner-primary:hover{background:var(--text-primary);color:var(--void);text-decoration:underline;text-underline-offset:.2em}
+body[data-training-learning] .learning-home{display:grid;gap:2rem;align-items:start}
+body[data-training-learning] .learning-home>section{margin:0;min-width:0}
+body[data-training-learning] .learning-step-list,body[data-training-learning] .learning-track-grid{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem}
+body[data-training-learning] .learning-step-list li,body[data-training-learning] .learning-track-grid li{min-width:0;margin:0}
+body[data-training-learning] :is(.learning-step,.learning-track-card){height:100%;display:flex;align-items:flex-start;gap:.8rem;min-height:3rem;padding:1rem;border:1px solid var(--line);border-radius:.65rem;background:var(--surface);color:var(--text-primary);text-decoration:none;overflow-wrap:anywhere}
+body[data-training-learning] .learning-step strong,body[data-training-learning] .learning-track-card strong{color:var(--the-light);display:block;margin-bottom:.25rem}
+body[data-training-learning] .learning-step span span,body[data-training-learning] .learning-track-card span{display:block;font-size:max(1.25rem,var(--reading-size));line-height:1.7}
+body[data-training-learning] :is(.learning-step,.learning-track-card):hover{border-color:var(--the-light)}
+body[data-training-learning] :is(.learning-step,.learning-track-card):hover strong{text-decoration:underline}
+body[data-training-learning] .step-number{flex:none;font-weight:700;color:var(--the-light);font-variant-numeric:tabular-nums}
+body[data-training-learning] .learning-track-card{flex-direction:column;gap:.35rem;height:100%}
+body[data-training-learning] .learning-card-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;align-items:stretch}
+body[data-training-learning] .learning-card-grid>*{min-width:0;margin:0}
+body[data-training-learning] .learning-card-grid .home-grid-cell{display:grid;gap:1rem;min-width:0}
+body[data-training-learning] .learning-local-nav{display:flex;flex-wrap:wrap;gap:.65rem;margin-block:.5rem 1.5rem}
+body[data-training-learning] .learning-local-nav a{min-height:3rem;max-width:100%;overflow-wrap:anywhere}
+body[data-training-learning] .learning-home .home-section-grid{grid-template-columns:minmax(0,1fr)}
+@media(min-width:48rem){
+ body[data-training-learning] .learning-step-list,body[data-training-learning] .learning-track-grid,body[data-training-learning] .learning-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body[data-training-learning] .learning-step-list li:last-child{grid-column:1/-1}
+}
+@media(max-width:48rem){
+ body[data-training-learning] .learning-nav-desktop{display:none}
+ body[data-training-learning] .learning-nav-mobile{display:block}
+ body[data-training-learning] .learning-nav a{padding:.5rem;min-height:3rem}
+ body[data-training-learning] .learning-home-masthead .actions,body[data-training-learning] .learning-local-nav{display:grid;grid-template-columns:minmax(0,1fr)}
+ body[data-training-learning] .learning-home-masthead .actions .button{width:100%}
+}
+:root[data-text-size=largest] body[data-training-learning] :is(.learning-step-list,.learning-track-grid,.learning-card-grid){grid-template-columns:minmax(0,1fr)}

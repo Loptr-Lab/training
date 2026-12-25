@@ -47,7 +47,7 @@ test('existing orientation and portfolio routes remain usable',()=>{
   assert(read('docs/index.html').includes('./threshold.html'));
   assert(read('docs/templates/training-plan.md').includes('proposed, submitted, accepted and deployed'));
   for(const p of ['docs/independent-work.html','docs/independent-work-handoff.html']){
-    assert(read(p).includes('./training.css?v=20261105-brand'));
+    assert(read(p).includes('./training.css?v=20261225-learner-flow'));
     assert(!/<form\b|<iframe\b/.test(read(p)));
   }
 });
@@ -60,7 +60,7 @@ test('Break This Build starts at the existing free onboarding route and links to
   assert(html.includes('development-environment.html#device-ladder'));
   assert(equipment.includes('independent-work.html#first-free-task'));
   assert(equipment.includes('id="mcp-unreal-exercise"'));
-  assert(equipment.includes('../training.css?v=20261105-brand'));
+  assert(equipment.includes('../training.css?v=20261225-learner-flow'));
   assert(!/<form\b|<iframe\b|<style\b|\sstyle=/.test(equipment));
 });
 test('the Practice Frame lesson links to the verified original rig and its limits',()=>{
