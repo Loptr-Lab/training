@@ -167,6 +167,33 @@ Segregation barred Montague from an engineering education in Arkansas. She earne
   paper-program exercise. Keep creator credits and rights, claims, narrative
   interpretation, original activity and proposed test distinct in your own note.
 
+## Optional reference shelf — Women Who Investigate: Evidence, Empathy and Agency
+
+For the Grad Student, PIXIE and Violet's Forensics Trail. Fictional representation and cultural knowledge are not empirical evidence or permission to copy characters; the viewing/reading list is optional and contains mature crime, trauma, grief and discrimination topics. Links open original sources only by choice.
+
+### Screen references
+
+- Jet Slootmaekers (Ainsley Seiger) and Violet Yee (Connie Shi), the technology-focused characters in the Law & Order franchise: [Peacock Organized Crime description](https://www.peacocktv.com/blog/law-and-order-organized-crime-season-5-release-date-trailer) and [Shi's self-authored biography](https://www.iamconnieshi.com/about). Shi identifies as mixed Chinese-American; do not infer Jet's or Yee's individual ethnicity beyond verified sources.
+- Bernadette Manuelito, Navajo tribal police officer played by Jessica Matten: [AMC interview](https://www.amc.com/blogs/dark-winds-q-and-a-why-jessica-matten-s-bernadette-is-poised-and-ready-for-native-superhero-status--1054590).
+- Roz Friendly, Alaska Native reporter played by Grace Dove: [ABC cast profile](https://abc.com/cast/92b045ea-25ac-4c6d-b361-db94dae43874), [official scene](https://www.youtube.com/watch?v=8_AfbDIHbzk).
+- Kasie Hines, forensic scientist played by Diona Reasonover: [CBS series](https://www.cbs.com/shows/ncis/about/) and [Reasonover's author/performer bio, including Periodic Talks](https://www.paramountpressexpress.com/cbs-entertainment/shows/ncis/talent/?view=diona-reasonover).
+- Rosa Diaz and Amy Santiago, Latina detectives with distinct personalities: [Latino USA interview with Stephanie Beatriz and Melissa Fumero](https://www.latinousa.org/2019/01/08/brooklynninenine/). Lighter comedy does not automatically mean children’s programming.
+
+### Reading references
+
+- Ramona Emerson, [Shutter](https://sohopress.com/books/shutter/), Navajo forensic photographer Rita Todacheene and supernatural fiction. The author is a Diné filmmaker and former forensic videographer. Best initial fit for the Forensics Trail.
+- Marcie R. Rendon, [Murder on the Red River](https://sohopress.com/books/murder-on-the-red-river/), young Ojibwe sleuth Cash Blackbear in Minnesota's Red River Valley; Rendon is an enrolled White Earth Nation member. [Series](https://sohopress.com/series/a-cash-blackbear-mystery/).
+- Jane Pek, [The Verifiers](https://www.penguinrandomhouse.com/books/671896/the-verifiers-by-jane-pek/), Claudia Lin, online identities, digital business and consent; [publisher reading guide](https://www.penguinrandomhouse.com/books/671896/the-verifiers-by-jane-pek/readers-guide/).
+- Colson Whitehead, [The Intuitionist](https://www.penguinrandomhouse.com/books/734129/the-intuitionist-by-colson-whitehead-introduction-by-colin-grant/), Black elevator inspector Lila Mae Watson and a fictional debate about measurement, intuition and institutional prejudice. Ask your library about borrowing in accessible formats.
+
+### Original applications
+
+- Grad Student: two competing explanations, missing information, a test for each; no unverified claims about actual people.
+- PIXIE: design a small evidence card with source attribution, observation, open question, confidence limits and a user-controlled next action. Synthetic or voluntarily supplied data only; no covert monitoring, diagnosis, sensitive data collection or automatic publication.
+- Violet: draft an original scene where listening to a witness and reviewing evidence both matter. Use our existing [Right to Live](https://violet.daddyslittlemortis.com/story/right-to-live.html) essay as context, not replication of an external scene.
+
+Keep fiction, real research and cultural knowledge distinct; do not appropriate sacred or restricted teachings or equate Indigenous cultures with mystical stereotypes. No canon or required list changes.
+
 ## Design & Color Language
 
 Full spec lives in the engine repo's `docs/design/DESIGN_BIBLE.md` — this is the
