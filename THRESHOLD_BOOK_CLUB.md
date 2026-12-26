@@ -6,7 +6,7 @@ meetings, appoint facilitators, create membership or change story/game canon.
 
 ## Start here
 
-1. Open `https://loptr-lab.github.io/training/threshold.html`. Training home also
+1. Open `https://loptrlab.com/training/threshold.html`. Training home also
    links to **The Threshold · read 15 minutes a day**. Holdings discovery and
    its desktop Projects window link to this same reader, rather than Mayhem.
 2. Choose one accessible book. Ask your local public library about print,
@@ -22,12 +22,15 @@ meetings, appoint facilitators, create membership or change story/game canon.
    optional personal reading record, [MyBibliotheca](https://mybibliotheca.org/)
    advertises book/page/audiobook tracking, private notes and data export. It is
    independent of this circle; the reader page does not connect to it or share
-   notes.
+   notes. Its current site also describes server-side transcription for optional
+   audio recordings. This is distinct from the reader's local notebook; keep
+   sensitive reflections local and review the external service's privacy terms
+   before recording or syncing.
 5. Keep notes private or choose an excerpt to discuss. The existing community
    entrance is https://made-sick.org/join.html. Introduce your book and one
    question there using its normal flow. No notes, identity or consent flags
    are carried in the link. This reader has no group feed or submission API.
-6. Explore https://loptr-lab.github.io/training/pixie-contributors.html when
+6. Explore https://loptrlab.com/training/pixie-contributors.html when
    ready for a bounded contribution. Reading alone is a valid place to begin.
 
 ## Comprehension practice, without grading people
@@ -94,6 +97,10 @@ locations; summarize in your own words. A facilitator does not accept canon.
   proposed original work. It does not contain accepted scenes or rules.
 - `scripts/build-threshold.cjs` generates the static `docs/threshold.html` from
   those sources. Edit sources, regenerate, and commit the generated result.
+- The optional science-and-storytelling lab links external sources by purpose:
+  evidence, creative reference, discovery and original proposal. Follow the
+  primary source rather than treating a social link or game as peer review.
+  See [the reader's reference notes](https://loptrlab.com/training/threshold.html#science-references).
 - The owning engine's design bible and canonical four-player rules remain
   authoritative. Duet is a separate two-player accessibility experiment.
 - *The Department of Truth* #16 informs art by Dominique's direction. The
@@ -198,7 +205,7 @@ and theme belong to the existing pckt editor and remain Dominique’s choice.
 
 The Threshold now includes a required business-reading lane alongside the
 unchanged seven-title story catalogue. Start the original fit-check class at
-https://loptr-lab.github.io/training/threshold-fit.html. Its publisher source is
+https://loptrlab.com/training/threshold-fit.html. Its publisher source is
 Dr. Kevin Burns’s Instructor’s Guide to The Power of Broke, the book by Daymond
 John with Daniel Paisner. The class carries the direct PDF citation and reading
 locators. No affiliation or endorsement is claimed.
