@@ -137,6 +137,26 @@ The [2018 Scully Effect study](https://geenadavisinstitute.org/wp-content/upload
 
 The [Threshold Library](https://duet.loptrlab.com/weaver/threshold/) and its [Elemental Compendium proposal shelf](https://duet.loptrlab.com/weaver/threshold/#proposal-shelf) provide the adjacent home for science, folklore and fictional powers. Notes remain private or shared by choice. This supplements the reader, not a new required title, canonical rule or validated learning outcome.
 
+### Notes, references and credits — reviewed December 26, 2026
+
+- Creative reference: Massive Science, MIT Press, Matteo Farinella. The
+  publisher and original campaign disagree on total package card count; no
+  copyrighted illustrations, text or deck mechanics are copied.
+- Institutional evidence: Geena Davis Institute (2018 survey) and NASA sources
+  above. For the botanical topic, compare [Kew's Adenium obesum record](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A76369-1)
+  and [NC State Extension's desert rose reference](https://plants.ces.ncsu.edu/plants/adenium-obesum/).
+  A real drought-adapted succulent is distinct from the fictional Rose
+  Mountain. Source-only observation; no plant handling or ingestion.
+- Optional discovery: [ATProto Science](https://atproto.science/) for its
+  researcher community, [Semble](https://semble.so/explore) for public link
+  collections (alpha), [Astrosky](https://astrosky.eco/) for space-science feeds.
+  These are not peer review or proof of accuracy; follow and verify original
+  publications. No signup, posting or integration required.
+- Related learning: [Ada Lovelace: computation, creativity and human agency](https://loptrlab.com/training/ai-engineering/resources/ada-lovelace.html)
+  already links her 1843 primary notes and historical games to an original
+  paper-program exercise. Keep creator credits and rights, claims, narrative
+  interpretation, original activity and proposed test distinct in your own note.
+
 ## Design & Color Language
 
 Full spec lives in the engine repo's `docs/design/DESIGN_BIBLE.md` — this is the
