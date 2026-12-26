@@ -7,7 +7,17 @@ const root=path.resolve(__dirname,'..');
 const plan=JSON.parse(fs.readFileSync(path.join(root,'docs/threshold-reading-plan.json'),'utf8'));
 test('reader preserves the original catalogue and supplies a distinct proposed task per book',()=>{
  const books=readBooks();
- assert.deepEqual(books.map(b=>b.title),['Altered Carbon','Ancillary Justice','Annihilation','The Left Hand of Darkness','Children of Time','Rules of Play','The Art of Game Design']);
+ assert.deepEqual(books.map(({title,author})=>[title,author]),[
+  ['Altered Carbon','Richard K. Morgan'],
+  ['Ancillary Justice','Ann Leckie'],
+  ['Annihilation','Jeff VanderMeer'],
+  ['The Left Hand of Darkness','Ursula K. Le Guin'],
+  ['Children of Time','Adrian Tchaikovsky'],
+  ['Rules of Play','Katie Salen & Eric Zimmerman'],
+  ['The Art of Game Design','Jesse Schell']
+ ]);
+ assert.match(books[0].connection,/^The direct reference point/);
+ assert.match(books[3].connection,/^Myth functioning/);
  assert.equal(new Set(plan.books.map(b=>b.id)).size,books.length);
  assert.deepEqual(plan.books.map(b=>b.title),books.map(b=>b.title));
  for(const b of plan.books){assert.match(b.id,/^[a-z][a-z-]+$/);for(const k of ['focus','question','task','review'])assert.ok(b[k].length>25,`${b.title}: ${k}`);}
@@ -22,7 +32,13 @@ test('static reader offers borrowing, comprehension and contribution routes with
  assert.doesNotMatch(html,/<style\b|\sstyle=|amazon\.com|<iframe\b/);
  assert.match(html,/id="threshold-save-local" type="checkbox">/);
  assert.match(html,/id="threshold-timer" role="timer" aria-live="off">15:00/);
- for(const b of readBooks())assert.ok(html.includes(b.title)&&html.includes(b.author.replaceAll('&','&amp;')));
+ for(const b of readBooks()){
+  const author=b.author.replaceAll('&','&amp;');
+  const query=new URLSearchParams({title:b.title,author:b.author}).toString().replaceAll('&','&amp;');
+  assert.ok(html.includes('<h3>'+b.title+'</h3><p>By '+author+'</p>'),b.title+' author credit');
+  assert.ok(html.includes('href="https://openlibrary.org/search?'+query+'"'),b.title+' edition lookup');
+  assert.ok(html.includes('>'+b.title+' — '+author+'</option>'),b.title+' reading selector credit');
+ }
 });
 test('generated reader remains current with its owning sources',()=>{
  assert.equal(fs.readFileSync(path.join(root,'docs/threshold.html'),'utf8'),build());
