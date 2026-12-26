@@ -43,3 +43,11 @@ test('static reader offers borrowing, comprehension and contribution routes with
 test('generated reader remains current with its owning sources',()=>{
  assert.equal(fs.readFileSync(path.join(root,'docs/threshold.html'),'utf8'),build());
 });
+
+test('accessible reading pathways provide direct resources without requiring enrollment',()=>{
+ const html=build();
+ assert.match(html,/<div id="accessible-reading"><h3>Choose an accessible reading format<\/h3>/);
+ for(const url of ['https://openlibrary.org/help/faq/reading','https://help.archive.org/help/program-overview/','https://www.loc.gov/nls/how-to-enroll/apply-for-nls-services/','https://www.loc.gov/nls/how-to-enroll/sign-up-for-bard-and-bard-mobile/bard-mobile-ios-version/','https://www.bookshare.org/help-and-learning-articles/adults-who-qualifies-for-bookshare','https://www.bookshare.org/adults','https://daisy.org/guidance/info-help/guidance-training/reading-systems/thorium-epub-reader-quick-start-guide/'])assert.ok(html.includes('href="'+url+'"'),url);
+ assert.match(html,/No listed service, account, paid membership or proof of disability is required by Loptr Lab/);
+ assert.match(html,/protected editions may require a loan or verified eligibility/);
+});
