@@ -246,6 +246,26 @@ its catalogue does not guarantee a borrowable copy, and borrowing may require
 an external account. Try resale bookstores, library sales or book exchanges
 before buying new. Amazon is optional, after these routes, never required.
 
+
+### Accessible reading routes
+
+- **Open Library and Internet Archive:** [reading and format help](https://openlibrary.org/help/faq/reading) explains open editions and registered lending. The [free print-disability accessibility program](https://help.archive.org/help/program-overview/) provides eligible readers with PDF, EPUB 3 and DAISY 3 files; its BookReader supports magnification and read-aloud. Unlocked accessible files may require a request.
+- **Audio and braille:** the US National Library Service is free for eligible readers with low vision, blindness or qualifying print disabilities. [Check NLS eligibility and apply](https://www.loc.gov/nls/how-to-enroll/apply-for-nls-services/); use the [BARD Mobile iPhone/iPad guide](https://www.loc.gov/nls/how-to-enroll/sign-up-for-bard-and-bard-mobile/bard-mobile-ios-version/) for VoiceOver and Zoom. [Bookshare eligibility](https://www.bookshare.org/help-and-learning-articles/adults-who-qualifies-for-bookshare) and its [adult reading options and fees](https://www.bookshare.org/adults) offer another route.
+- **Choose a reader:** the [DAISY Consortium’s Thorium guide](https://daisy.org/guidance/info-help/guidance-training/reading-systems/thorium-epub-reader-quick-start-guide/) covers accessible desktop reading; Internet Archive’s program lists mobile reading options too. Format compatibility and availability depend on the edition, device and access rights.
+
+Read freely available titles under their stated rights; protected editions may require a loan or verified eligibility. No listed service, account, paid membership or proof of disability is required by Loptr Lab. Ask your library if you cannot find an accessible edition.
+
+
+### Accessibility and game preservation
+
+Learn from independent organizations working to make play accessible and preserve its history.
+
+- **Accessible play:** [AbleGamers Player Panels](https://ablegamers.org/our-programs/accessibility-unlocked/player-panels/) models compensated testing by disabled players; [SpecialEffect](https://www.specialeffect.org.uk/) explores adaptive controls and eye-gaze play. To practice in our ecosystem, see [Break This Build](https://loptrlab.com/training/independent-work.html#break-this-build-2027).
+- **History and archives:** [The Strong’s Women in Games Initiative](https://www.museumofplay.org/collections/icheg/women-in-games-initiative/) documents women’s contributions; the [Video Game History Foundation’s digital archive](https://archive.gamehistory.org/) offers research collections, not a game-download service.
+- **Preservation:** [Software Preservation Network](https://www.softwarepreservationnetwork.org/about-spn/) shares approaches to long-term software access, documentation and preservation.
+
+These are independent organizations and optional references, not Loptr Lab partnerships or endorsements. Check collection permissions before reusing assets.
+
 After reading, write a few sentences about what happened or what claim was
 made, the detail supporting your interpretation, and a question you still have.
 Use the reader’s sample comprehension questions to separate recall, evidence,

@@ -7,7 +7,17 @@ const root=path.resolve(__dirname,'..');
 const plan=JSON.parse(fs.readFileSync(path.join(root,'docs/threshold-reading-plan.json'),'utf8'));
 test('reader preserves the original catalogue and supplies a distinct proposed task per book',()=>{
  const books=readBooks();
- assert.deepEqual(books.map(b=>b.title),['Altered Carbon','Ancillary Justice','Annihilation','The Left Hand of Darkness','Children of Time','Rules of Play','The Art of Game Design']);
+ assert.deepEqual(books.map(({title,author})=>[title,author]),[
+  ['Altered Carbon','Richard K. Morgan'],
+  ['Ancillary Justice','Ann Leckie'],
+  ['Annihilation','Jeff VanderMeer'],
+  ['The Left Hand of Darkness','Ursula K. Le Guin'],
+  ['Children of Time','Adrian Tchaikovsky'],
+  ['Rules of Play','Katie Salen & Eric Zimmerman'],
+  ['The Art of Game Design','Jesse Schell']
+ ]);
+ assert.match(books[0].connection,/^The direct reference point/);
+ assert.match(books[3].connection,/^Myth functioning/);
  assert.equal(new Set(plan.books.map(b=>b.id)).size,books.length);
  assert.deepEqual(plan.books.map(b=>b.title),books.map(b=>b.title));
  for(const b of plan.books){assert.match(b.id,/^[a-z][a-z-]+$/);for(const k of ['focus','question','task','review'])assert.ok(b[k].length>25,`${b.title}: ${k}`);}
@@ -22,8 +32,29 @@ test('static reader offers borrowing, comprehension and contribution routes with
  assert.doesNotMatch(html,/<style\b|\sstyle=|amazon\.com|<iframe\b/);
  assert.match(html,/id="threshold-save-local" type="checkbox">/);
  assert.match(html,/id="threshold-timer" role="timer" aria-live="off">15:00/);
- for(const b of readBooks())assert.ok(html.includes(b.title)&&html.includes(b.author.replaceAll('&','&amp;')));
+ for(const b of readBooks()){
+  const author=b.author.replaceAll('&','&amp;');
+  const query=new URLSearchParams({title:b.title,author:b.author}).toString().replaceAll('&','&amp;');
+  assert.ok(html.includes('<h3>'+b.title+'</h3><p>By '+author+'</p>'),b.title+' author credit');
+  assert.ok(html.includes('href="https://openlibrary.org/search?'+query+'"'),b.title+' edition lookup');
+  assert.ok(html.includes('>'+b.title+' — '+author+'</option>'),b.title+' reading selector credit');
+ }
 });
 test('generated reader remains current with its owning sources',()=>{
  assert.equal(fs.readFileSync(path.join(root,'docs/threshold.html'),'utf8'),build());
+});
+
+test('accessible reading pathways provide direct resources without requiring enrollment',()=>{
+ const html=build();
+ assert.match(html,/<div id="accessible-reading"><h3>Choose an accessible reading format<\/h3>/);
+ for(const url of ['https://openlibrary.org/help/faq/reading','https://help.archive.org/help/program-overview/','https://www.loc.gov/nls/how-to-enroll/apply-for-nls-services/','https://www.loc.gov/nls/how-to-enroll/sign-up-for-bard-and-bard-mobile/bard-mobile-ios-version/','https://www.bookshare.org/help-and-learning-articles/adults-who-qualifies-for-bookshare','https://www.bookshare.org/adults','https://daisy.org/guidance/info-help/guidance-training/reading-systems/thorium-epub-reader-quick-start-guide/'])assert.ok(html.includes('href="'+url+'"'),url);
+ assert.match(html,/No listed service, account, paid membership or proof of disability is required by Loptr Lab/);
+ assert.match(html,/protected editions may require a loan or verified eligibility/);
+});
+
+test('accessibility and preservation shelf retains independent organizations and existing learning pathway',()=>{
+ const html=build();
+ assert.match(html,/<section class="panel" id="accessibility-preservation"/);
+ for(const url of ['https://ablegamers.org/our-programs/accessibility-unlocked/player-panels/','https://www.specialeffect.org.uk/','https://www.museumofplay.org/collections/icheg/women-in-games-initiative/','https://archive.gamehistory.org/','https://www.softwarepreservationnetwork.org/about-spn/','./independent-work.html#break-this-build-2027'])assert.ok(html.includes('href="'+url+'"'),url);
+ assert.match(html,/not Loptr Lab partnerships or endorsements/);
 });
