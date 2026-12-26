@@ -68,3 +68,13 @@ test('Raye Montague is a distinct optional science reading with credited portrai
  assert.ok(fs.statSync(path.join(root,'docs/assets/raye-montague-2017.png')).size>1000);
  assert.match(html,/optional reflection, not a technical ship-design lesson, required reading, employment promise, or canon change/);
 });
+
+test('optional Women Who Investigate shelf keeps fiction, evidence and consent distinct',()=>{
+ const html=build();
+ assert.match(html,/<section id="women-who-investigate" class="panel"/);
+ assert.match(html,/href="#women-who-investigate"/);
+ for(const term of ['Jet Slootmaekers','Violet Yee','Bernadette Manuelito','Roz Friendly','Kasie Hines','Rosa Diaz','Amy Santiago','Shutter','Murder on the Red River','The Verifiers','The Intuitionist','Grad Student:','PIXIE:','Violet:']) assert.ok(html.includes(term),term);
+ for(const u of ['sohopress.com/books/shutter/','sohopress.com/books/murder-on-the-red-river/','penguinrandomhouse.com/books/671896/the-verifiers-by-jane-pek/','www.iamconnieshi.com/about','www.youtube.com/watch?v=8_AfbDIHbzk']) assert.ok(html.includes(u),u);
+ assert.match(html,/Synthetic or voluntarily supplied data|synthetic or voluntarily supplied data/);
+ assert.match(html,/does not alter the seven-book reading list/);
+});
