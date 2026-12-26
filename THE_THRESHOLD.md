@@ -123,6 +123,20 @@ studio while this gets built:
   This is a proposed exercise, not a claim about particular panels or an
   instruction to reproduce the issue’s artwork.
 
+## Optional science and storytelling lab — Women of Science Tarot
+
+This 15-minute route sits beside the seven-book daily choice list, not inside it.
+[Women of Science Tarot](https://mitpress.mit.edu/9780262539937/women-of-science-tarot/), by Massive Science, published by The MIT Press in 2020 and illustrated by Matteo Farinella, connects scientific concepts to stories. Its major arcana explore scientific concepts; 56 minor arcana feature women who contributed to STEM. See its [original campaign](https://massivesci.com/tarot/). The publisher and campaign differ on the total card count; we do not assert a verified total. No card artwork, text or gameplay is reproduced.
+
+The [2018 Scully Effect study](https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf) surveyed 2,021 US women aged 25 and older using an opt-in sample. Among respondents familiar with Dana Scully, 63% reported increased confidence regarding male-dominated professions. Self-reported association is not evidence that watching media or playing a game causes entry into STEM. Science creators' videos can open a door to a question; check credible sources rather than equating discovery with expertise.
+
+1. **Choose (3 minutes):** a woman in STEM and a concept, such as Katherine Johnson and orbital trajectories. No purchase required.
+2. **Investigate (5 minutes):** read or watch a credible source with captions or transcript, noting source, date and locator. Start with [NASA’s Katherine Johnson biography](https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/), [NASA's video](https://science.nasa.gov/resource/hidden-figures-and-katherine-johnson/), or [NASA’s explanation of gravity](https://science.nasa.gov/universe/overview/forces/).
+3. **Separate (4 minutes):** one observed fact, a testable explanation/question, and a labeled fictional or metaphorical interpretation. Tarot is not scientific evidence.
+4. **Make (3 minutes):** propose an original symbol, textual card, or game rule. A fictional navigator might compare two incomplete route accounts and ask what evidence would justify a choice; this isn't a physical orbit simulation. Add text description, keyboard/touch or untimed alternative and non-color cue. State what a test would show.
+
+The [Threshold Library](https://duet.loptrlab.com/weaver/threshold/) and its [Elemental Compendium proposal shelf](https://duet.loptrlab.com/weaver/threshold/#proposal-shelf) provide the adjacent home for science, folklore and fictional powers. Notes remain private or shared by choice. This supplements the reader, not a new required title, canonical rule or validated learning outcome.
+
 ## Design & Color Language
 
 Full spec lives in the engine repo's `docs/design/DESIGN_BIBLE.md` — this is the
