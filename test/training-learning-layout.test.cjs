@@ -40,3 +40,36 @@ test('career selection comes before equipment; QA lesson and lab have direct fir
  assert.match(lab,/href="\.\/01-footage-to-adventure.html">Start experiment 01/);
  assert.match(lab,/id="repairing-babel"/);
 });
+test('learner route map has five existing stops, real career branches and PIXIE return',()=>{
+ const home=read('index.html'),directory=read('site-directory.html');
+ const route=home.match(/<ol class="learning-step-list route-line"[^>]*>([\s\S]*?)<\/ol>/);
+ assert.ok(route);
+ const stops=[...route[1].matchAll(/<a class="learning-step" href="([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(stops,['./threshold.html','./tracks/index.html','./independent-work.html#break-this-build-2027','./pixie-contributors.html#work-to-evidence','./independent-work.html']);
+ const branch=home.match(/<aside class="panel route-branches"[\s\S]*?<\/aside>/)[0];
+ for(const dest of ['tracks/software-development.html','tracks/game-development.html','tracks/accessible-playtesting-qa.html','tracks/audio.html','tracks/video.html','tracks/design.html','tracks/art-animation.html','tracks/hybrid-creative-technology.html','ai-engineering/index.html','pixie-contributors.html#work-to-evidence']){
+  assert.ok(branch.includes('href="./'+dest+'"'),dest);
+ }
+ for(const [,href] of branch.matchAll(/href="([^"]+)"/g)){
+  const [dest,anchor]=href.split('#'), target=path.resolve(root,dest);
+  assert.ok(fs.existsSync(target),href);
+  if(anchor)assert.ok(read(dest).includes('id="'+anchor+'"'),href);
+ }
+ assert.match(home,/href="\.\/site-directory.html">Explore the full curriculum and site map/);
+ assert.match(directory,/href="\.\/#journey-title">Follow the learner route map/);
+});
+test('directory inventories every authored HTML page and sitemap lists every canonical route',()=>{
+ const directory=read('site-directory.html'),sitemap=read('sitemap.xml');
+ const files=all(root).map(file=>path.relative(root,file).split(path.sep).join('/')).sort();
+ const listed=[...directory.matchAll(/<code>([^<]+\.html)<\/code>/g)].map(m=>m[1]).sort();
+ assert.deepEqual(listed,files);
+ assert.match(directory,new RegExp('<strong>Inventory:</strong> '+files.length+' HTML documents'));
+ const actual=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]).sort();
+ const expected=files.map(file=>{const canonical=read(file).match(/<link rel="canonical" href="([^"]+)"/);assert.ok(canonical,file);return canonical[1]}).sort();
+ assert.deepEqual(actual,expected);
+ for(const [,href,file] of directory.matchAll(/<a href="([^"]+)">[^<]*<\/a> <code>([^<]+\.html)<\/code>/g)){
+  const url=new URL(href,'https://loptrlab.com/training/site-directory.html');
+  const relative=url.pathname.replace('/training/','');
+  assert.equal(relative.endsWith('/')||relative===''?relative+'index.html':relative,file,href);
+ }
+});
