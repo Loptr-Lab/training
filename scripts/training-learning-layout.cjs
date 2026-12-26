@@ -1,7 +1,7 @@
 /* Build-time Training chrome. Static, accessible, no new runtime or stylesheet. */
 const fs = require('node:fs');
 const path = require('node:path');
-const VERSION = '20261225-learner-flow';
+const VERSION = '20261226-learning-map';
 const routes = [
   ['Training home','index.html'], ['Start','threshold.html'],
   ['Choose your work','tracks/index.html'], ['Practice','independent-work.html#break-this-build-2027'],

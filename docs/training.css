@@ -215,3 +215,18 @@ body[data-training-learning] .learning-home .home-section-grid{grid-template-col
  body[data-training-learning] .learning-home-masthead .actions .button{width:100%}
 }
 :root[data-text-size=largest] body[data-training-learning] :is(.learning-step-list,.learning-track-grid,.learning-card-grid){grid-template-columns:minmax(0,1fr)}
+
+/* Learner route map: static numbered stops and a branch panel, not a progress tracker. */
+body[data-training-learning] .training-route-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:1.5rem;align-items:start}
+body[data-training-learning] .training-route-map .route-line{grid-template-columns:minmax(0,1fr);position:relative;margin:0;padding-inline-start:1.35rem;gap:.75rem;isolation:isolate}
+body[data-training-learning] .training-route-map .route-line::before{content:"";position:absolute;inset-block:.8rem;inset-inline-start:.4rem;border-inline-start:2px solid var(--the-light);z-index:-1}
+body[data-training-learning] .training-route-map .route-line li{position:relative;grid-column:auto}
+body[data-training-learning] .training-route-map .route-line li::before{content:"";position:absolute;inset-inline-start:-1.25rem;inset-block-start:1.4rem;width:.65rem;height:.65rem;border:2px solid var(--the-light);border-radius:50%;background:var(--void)}
+body[data-training-learning] .training-route-map .learning-step{height:auto;min-height:3rem}
+body[data-training-learning] .route-branches{margin:0;min-width:0;height:auto}
+body[data-training-learning] .route-branch-list{padding-inline-start:0;list-style:none;margin-block:1rem}
+body[data-training-learning] .route-branch-list li+li{border-block-start:1px solid var(--line);padding-block-start:.75rem;margin-block-start:.75rem}
+body[data-training-learning] .route-branch-list a{display:inline-block;padding-block:.3rem}
+body[data-training-learning] .route-directory-link{margin-block:1rem 0}
+:root[data-text-size=largest] body[data-training-learning] .training-route-map{grid-template-columns:minmax(0,1fr)}
+@media(forced-colors:active){body[data-training-learning] .training-route-map .route-line::before,body[data-training-learning] .training-route-map .route-line li::before{border-color:CanvasText}}
