@@ -255,6 +255,17 @@ before buying new. Amazon is optional, after these routes, never required.
 
 Read freely available titles under their stated rights; protected editions may require a loan or verified eligibility. No listed service, account, paid membership or proof of disability is required by Loptr Lab. Ask your library if you cannot find an accessible edition.
 
+
+### Accessibility and game preservation
+
+Learn from independent organizations working to make play accessible and preserve its history.
+
+- **Accessible play:** [AbleGamers Player Panels](https://ablegamers.org/our-programs/accessibility-unlocked/player-panels/) models compensated testing by disabled players; [SpecialEffect](https://www.specialeffect.org.uk/) explores adaptive controls and eye-gaze play. To practice in our ecosystem, see [Break This Build](https://loptrlab.com/training/independent-work.html#break-this-build-2027).
+- **History and archives:** [The Strong’s Women in Games Initiative](https://www.museumofplay.org/collections/icheg/women-in-games-initiative/) documents women’s contributions; the [Video Game History Foundation’s digital archive](https://archive.gamehistory.org/) offers research collections, not a game-download service.
+- **Preservation:** [Software Preservation Network](https://www.softwarepreservationnetwork.org/about-spn/) shares approaches to long-term software access, documentation and preservation.
+
+These are independent organizations and optional references, not Loptr Lab partnerships or endorsements. Check collection permissions before reusing assets.
+
 After reading, write a few sentences about what happened or what claim was
 made, the detail supporting your interpretation, and a question you still have.
 Use the reader’s sample comprehension questions to separate recall, evidence,

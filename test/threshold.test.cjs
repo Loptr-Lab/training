@@ -51,3 +51,10 @@ test('accessible reading pathways provide direct resources without requiring enr
  assert.match(html,/No listed service, account, paid membership or proof of disability is required by Loptr Lab/);
  assert.match(html,/protected editions may require a loan or verified eligibility/);
 });
+
+test('accessibility and preservation shelf retains independent organizations and existing learning pathway',()=>{
+ const html=build();
+ assert.match(html,/<section class="panel" id="accessibility-preservation"/);
+ for(const url of ['https://ablegamers.org/our-programs/accessibility-unlocked/player-panels/','https://www.specialeffect.org.uk/','https://www.museumofplay.org/collections/icheg/women-in-games-initiative/','https://archive.gamehistory.org/','https://www.softwarepreservationnetwork.org/about-spn/','./independent-work.html#break-this-build-2027'])assert.ok(html.includes('href="'+url+'"'),url);
+ assert.match(html,/not Loptr Lab partnerships or endorsements/);
+});
