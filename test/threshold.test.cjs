@@ -58,3 +58,13 @@ test('accessibility and preservation shelf retains independent organizations and
  for(const url of ['https://ablegamers.org/our-programs/accessibility-unlocked/player-panels/','https://www.specialeffect.org.uk/','https://www.museumofplay.org/collections/icheg/women-in-games-initiative/','https://archive.gamehistory.org/','https://www.softwarepreservationnetwork.org/about-spn/','./independent-work.html#break-this-build-2027'])assert.ok(html.includes('href="'+url+'"'),url);
  assert.match(html,/not Loptr Lab partnerships or endorsements/);
 });
+
+test('Raye Montague is a distinct optional science reading with credited portrait and accessible media',()=>{
+ const html=build();
+ assert.match(html,/<article id="raye-montague" class="panel"/);
+ for(const url of ['https://www.ipgbook.com/overnight-code-products-9781641602617.php','https://www.pbs.org/video/arkansas-womens-hall-of-fame-raye-montigue-zrdt5o/','https://www.youtube.com/watch?v=1ejoOFulfmQ','https://arstudies.contentdm.oclc.org/digital/collection/findingaids/id/12895/rec/1','https://commons.wikimedia.org/wiki/File:Raye_Montague_in_2017.jpg']) assert.ok(html.includes('href="'+url+'"'),url);
+ assert.match(html,/3 minutes 13 seconds, closed captions/);
+ assert.match(html,/src="\.\/assets\/raye-montague-2017\.png" alt="Raye Montague/);
+ assert.ok(fs.statSync(path.join(root,'docs/assets/raye-montague-2017.png')).size>1000);
+ assert.match(html,/optional reflection, not a technical ship-design lesson, required reading, employment promise, or canon change/);
+});

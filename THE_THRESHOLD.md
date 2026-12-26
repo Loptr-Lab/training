@@ -137,6 +137,16 @@ The [2018 Scully Effect study](https://geenadavisinstitute.org/wp-content/upload
 
 The [Threshold Library](https://duet.loptrlab.com/weaver/threshold/) and its [Elemental Compendium proposal shelf](https://duet.loptrlab.com/weaver/threshold/#proposal-shelf) provide the adjacent home for science, folklore and fictional powers. Notes remain private or shared by choice. This supplements the reader, not a new required title, canonical rule or validated learning outcome.
 
+### Featured reading — Raye Montague (1935–2018): Overnight Code
+
+Segregation barred Montague from an engineering education in Arkansas. She earned a business degree in 1956, entered the Navy as a civilian clerk typist, pursued computing and engineering education through work and night classes, and raised her son as a single mother. In 1971 she and her team produced a historic computer-generated preliminary ship design in 18 hours and 26 minutes; she later became the Navy’s first female program director of ships. The Navy's historical podcast dates this achievement to 1971.
+
+- **Read:** Paige Bowers and David R. Montague, *Overnight Code: The Life of Raye Montague, the Woman Who Revolutionized Naval Engineering* (Lawrence Hill Books, 2021). [Publisher and editions](https://www.ipgbook.com/overnight-code-products-9781641602617.php), [audiobook narrated by Robin Eller](https://downpour.com/products/book-dyk1). Ask a local library about access; purchase is optional.
+- **Watch:** [PBS Arkansas Women’s Hall of Fame (3:13, closed captions)](https://www.pbs.org/video/arkansas-womens-hall-of-fame-raye-montigue-zrdt5o/); [Against the Odds, U.S. Navy documentary](https://www.youtube.com/watch?v=1ejoOFulfmQ).
+- **Investigate:** [Naval History and Heritage Command podcast part 1](https://www.history.navy.mil/news-and-events/anchored-in-history/podcast-navy-innovator-raye-montague-pt1.html) and [part 2](https://www.history.navy.mil/news-and-events/anchored-in-history/podcast-navy-innovator-raye-montague-pt2.html); [The HistoryMakers oral history biography](https://www.thehistorymakers.org/biography/raye-jean-montague); [University of Arkansas at Little Rock finding aid](https://arstudies.contentdm.oclc.org/digital/collection/findingaids/id/12895/rec/1).
+- **Image credit:** U.S. Navy, April 4, 2017, [portrait cropped by a Wikimedia Commons contributor; public domain](https://commons.wikimedia.org/wiki/File:Raye_Montague_in_2017.jpg). Displayed as a locally hosted PNG; no endorsement implied.
+- **Original reflection:** When a credential or resource is inaccessible, how can a community recognize demonstrated ability and remove the barrier without demanding unpaid or unsafe work? Compare one real access barrier with a small, accessible, non-military design or paper-prototype workflow. State what evidence would show it works. This is not a new required title, technical ship-design lesson, job promise or canon.
+
 ### Notes, references and credits — reviewed December 26, 2026
 
 - Creative reference: Massive Science, MIT Press, Matteo Farinella. The
