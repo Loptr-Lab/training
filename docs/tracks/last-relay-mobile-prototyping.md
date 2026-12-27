@@ -31,6 +31,22 @@ Try it with any suitable tool. [Aura Mobile's public documentation](https://www.
 
 </div>
 
+<div class="section" aria-labelledby="art-direction">
+
+## Visual direction · Relay at Dusk
+
+![Relay at Dusk concept board: dark navy arena outlined in ivory, brass rover, mint circular beacon and lavender rectangular exit with distinct silhouettes.](../assets/last-relay-palette.svg)
+
+Original palette study; not a game screenshot. Do not change the Training site palette. Navy background `#101828`, arena `#26384A`, ivory text and arena outline `#F8F3E6` (10.85:1 against arena), brass rover `#EBD27F` (8.05:1), mint beacon `#66D9BE` (7.00:1), lavender exit `#C6ABFF` (6.11:1), white focus `#FFFFFF` (12.02:1), salmon low energy `#FFB3A9` (7.03:1). Flat-color contrast is not rendered-scene validation. Label distinct shapes and use numerical energy and text outcomes; retest grayscale, lighting, keyboard and reduced motion.
+
+- [Quaternius Ultimate Space Kit](https://quaternius.com/packs/ultimatespacekit.html) (CC0): [Rover](https://poly.pizza/m/tzOLXetacM) and [Roof Antenna](https://poly.pizza/m/Fbdg52kqJ6) (each CC0, FBX/glTF). Start with these two only and original geometric pads.
+- [Quaternius Modular Sci-Fi Megakit](https://quaternius.com/packs/modularscifimegakit.html) (CC0 free subset): later environment candidate; no purchase.
+- [Poly Haven Metal Plate](https://polyhaven.com/a/metal_plate), Rob Tuytel ([CC0](https://polyhaven.com/license)): optional lightweight texture.
+
+Record creator, exact URL, included license, download date, version/hash, modifications and credit. [Quaternius FAQ](https://quaternius.com/faq) explains per-pack licenses. No third-party files imported, purchased or uploaded; verify included license before import. Hold vendor uploads until evaluation and data-use conditions are clarified.
+
+</div>
+
 <div class="section" aria-labelledby="practice">
 
 ## 2 · Test choices and consequences
@@ -98,6 +114,15 @@ Use this as a bounded introductory exercise within our [existing 2027 pathway](.
 4.  **Opportunity:** submit one scoped proposal through [Break This Build](https://break.loptrlab.com/). Paid testing requires a separately agreed rate, time and accommodations. Free practice is optional; it does not confer employment or membership.
 
 The January community host and GameXcel schedule remains unchanged. If accepted, one small isolated Temperance mechanic could be the next learning assignment; the [existing browser rehearsal](https://ceo.loptrlab.com/Paragon-Reborn/play/) remains the baseline. Do not fork or migrate the game. A later native Unreal or Unity build requires a compatible connected desktop project, backed-up source, an approved export plan, review of generated code and dependencies, and human device testing. A Slice export is documented as a starting point, not a one-to-one port; we have not tested that export.
+
+### Practice assignment: verify, improve, retest
+
+1. Move by touch and keyboard independently; check direction, collision and player visibility.
+2. Dash from full energy; log energy before, just after and after recharge. Repeat from identical starting conditions with each modifier.
+3. Test both beacon outcomes (sufficient/insufficient energy), free exit, and reset after each ending.
+4. Test enlarged text, focus order, non-color cues, touch targets and reduced motion; native screen-reader evidence requires a tester using usual hardware/settings.
+
+Private cost log: date, build/version, credits before and after, actual cash charge, human minutes, accepted mechanic. Unknown consumption stays blank; no spend approved.
 
 Use one concrete deliverable: a private test record with three reproducible cases, a barrier or reasoned pass, and a retest plan. Let the reviewer decide whether the evidence is ready; speed and AI usage are not the score.
 
