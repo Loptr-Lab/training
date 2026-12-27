@@ -1,0 +1,38 @@
+name: Last Relay responsive review
+on:
+  push:
+    branches: [qa/last-relay-responsive-20261227]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 548ea1fa5665d0826cadd21e5d5c05cc191e0c19
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8765 --directory docs >/tmp/last-relay-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            for width in (320,390,768,1366):
+              for scale in (1,2):
+                page=b.new_page(viewport={'width':width,'height':900})
+                response=page.goto('http://localhost:8765/tracks/last-relay-mobile-prototyping.html')
+                assert response.status==200
+                # Apply the actual root text multiplier; test layout at 200%.
+                page.evaluate("(scale) => document.documentElement.style.fontSize = (parseFloat(getComputedStyle(document.documentElement).fontSize)*scale)+'px'",scale)
+                page.wait_for_timeout(200)
+                result=page.evaluate("""() => ({viewport:innerWidth,doc:document.documentElement.scrollWidth,body:parseFloat(getComputedStyle(document.querySelector('article p')).fontSize),images:[...document.querySelectorAll('article img')].map(i=>({src:i.getAttribute('src'),loaded:i.complete&&i.naturalWidth>0,fit:i.getBoundingClientRect().right<=innerWidth+1})),styles:document.querySelectorAll('link[rel=stylesheet]').length,nav:document.querySelectorAll('[data-training-learning-nav]').length})""")
+                print(width,scale,result,flush=True)
+                assert result['doc']<=width+1 and result['styles']==1 and result['nav']==1 and len(result['images'])==2 and all(i['loaded'] and i['fit'] for i in result['images'])
+                assert page.get_by_role('heading',name='Visual direction · Relay at Dusk').is_visible()
+                page.get_by_role('link',name='Start the practice').click()
+                assert page.url.endswith('#practice')
+                page.close()
+            b.close()
+          PY
