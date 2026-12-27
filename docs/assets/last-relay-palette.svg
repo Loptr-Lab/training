@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" role="img" aria-labelledby="title description">
+<title id="title">Relay at Dusk — original game palette study</title>
+<desc id="description">The navy arena with an ivory border features a large brass rover, a mint circular beacon and lavender rectangular exit. Each shape is labeled. The right panel lists contrast-safe palette colors and hex codes.</desc>
+<rect width="1120" height="520" rx="24" fill="#101828"/>
+<text x="40" y="48" fill="#F8F3E6" font-family="system-ui,sans-serif" font-size="28" font-weight="700">RELAY AT DUSK</text>
+<rect x="40" y="76" width="620" height="404" rx="18" fill="#26384A" stroke="#F8F3E6" stroke-width="3"/>
+<path d="M350 408 L350 300 L170 300 L170 164 M350 300 L535 300 L535 164" stroke="#F8F3E6" stroke-width="4" stroke-dasharray="9 12" opacity=".8" fill="none"/>
+<g fill="#26384A" stroke="#C6ABFF" stroke-width="9"><rect x="119" y="110" width="102" height="88" rx="10"/><path d="M144 154h51m-19-19 19 19-19 19" fill="none"/></g>
+<text x="170" y="233" fill="#F8F3E6" font-size="23" font-family="system-ui,sans-serif" text-anchor="middle" font-weight="700">EXIT</text>
+<g fill="none" stroke="#66D9BE" stroke-width="8"><circle cx="535" cy="154" r="47"/><path d="M514 167h42m-21-33v33m-15-47q15-13 30 0"/></g>
+<text x="535" y="233" fill="#F8F3E6" font-size="23" font-family="system-ui,sans-serif" text-anchor="middle" font-weight="700">BEACON</text>
+<g stroke="#FFFFFF" stroke-width="4" fill="#EBD27F"><rect x="295" y="349" width="110" height="64" rx="12"/><rect x="311" y="338" width="22" height="22" rx="5"/><rect x="368" y="338" width="22" height="22" rx="5"/><rect x="311" y="402" width="22" height="22" rx="5"/><rect x="368" y="402" width="22" height="22" rx="5"/><path d="M338 379l12-16 12 16z" fill="#101828" stroke="none"/></g>
+<text x="350" y="454" fill="#F8F3E6" font-family="system-ui,sans-serif" font-size="23" font-weight="700" text-anchor="middle">PLAYER  ·  ENERGY 3/3</text>
+<g font-family="system-ui,sans-serif" font-size="19" fill="#F8F3E6">
+<rect x="704" y="86" width="42" height="42" rx="6" fill="#F8F3E6"/><text x="765" y="113">Ivory · #F8F3E6</text>
+<rect x="704" y="142" width="42" height="42" rx="6" fill="#EBD27F"/><text x="765" y="169">Brass · #EBD27F</text>
+<rect x="704" y="198" width="42" height="42" rx="6" fill="#66D9BE"/><text x="765" y="225">Mint · #66D9BE</text>
+<rect x="704" y="254" width="42" height="42" rx="6" fill="#C6ABFF"/><text x="765" y="281">Lavender · #C6ABFF</text>
+<rect x="704" y="310" width="42" height="42" rx="6" fill="#FFB3A9"/><text x="765" y="337">Low energy · #FFB3A9</text>
+<rect x="704" y="366" width="42" height="42" rx="6" fill="#FFFFFF"/><text x="765" y="393">Focus · #FFFFFF</text>
+<rect x="704" y="422" width="42" height="42" rx="6" fill="#26384A" stroke="#F8F3E6" stroke-width="2"/><text x="765" y="449">Arena · #26384A</text></g>
+</svg>

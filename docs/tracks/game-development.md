@@ -19,6 +19,10 @@ Implement and test game systems, use an engine and source control, create or int
 
 Separate requirements for programming, art, audio, design, testing, and target-platform builds. A minimum configuration must run the real learning tasks reliably; preferred capabilities must be tied to a documented barrier or workflow gain. Review [accessibility needs](../accessibility/index.md) before comparing systems.
 
+## Applied game design: Last Relay
+
+[Practice the Last Relay lesson](./last-relay-mobile-prototyping.html). Follow the founder-led iPad milestone from a scoped mechanic to testable evidence; review tool costs, privacy and rights before adopting it.
+
 ## Applied game design: Float Chess evolution
 
 [Compare the archived October prototype with the maintained Derry game](./float-chess-evolution.md). Learn rules/presentation separation, feedback, accessible input, player agency, regression tests and release provenance using real project revisions. The archive is source-only; practice uses the maintained game. No new variant or engine.
