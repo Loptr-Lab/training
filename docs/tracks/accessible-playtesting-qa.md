@@ -26,6 +26,8 @@ Choose a task, build, device, input method, expected outcome and optional 20–3
 
 ## 3 · Practice with DUET
 
+**Optional foundational practice:** [Last Relay](./last-relay-mobile-prototyping.html#practice) offers a bounded mobile prototype exercise on movement, resource choices and consequences. Then continue with DUET below; neither exercise replaces paid native accessibility testing.
+
 Open [DUET](https://duet.loptrlab.com/) in a browser as a guest. Attempt First Movement onboarding, a legal move, then available turn, invalid-move, reset and diplomacy interactions. Test whether board state, instructions and legal destinations are understandable without relying on color or vision alone. If the build lacks a feature, record that limitation rather than invent a result.
 
 Record date, URL/build, actual OS/browser, input and assistive technology if used; record pass, fail, blocked or not tested for each case. Keep physical iPad/Safari/VoiceOver acceptance separate from automated and emulated tests. Use the existing [DUET accessibility acceptance issue #97](https://github.com/Loptr-Lab/duet-solo-hackathon/issues/97) and [rules matrix #95](https://github.com/Loptr-Lab/duet-solo-hackathon/issues/95); search existing reports before filing new issues. Use approved GameXcel sessions when available, not a duplicate campaign. Share only de-identified, consent-cleared technical findings in GitHub.

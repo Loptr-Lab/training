@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" role="img" aria-labelledby="t d">
+<title id="t">Last Relay: one choice, two consequences</title><desc id="d">A schematic map, not a vendor screenshot. From start at the bottom, move to the free exit on the upper left or the beacon on the upper right, which requires at least two energy. Both outcomes are valid.</desc>
+<rect width="1120" height="520" rx="18" fill="#101820"/>
+<rect x="34" y="30" width="1052" height="460" rx="12" fill="#192B32" stroke="#718894" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="26" text-anchor="middle" fill="#F5F8F8">
+<text x="560" y="67" font-weight="bold" font-size="30">LAST RELAY · DECISION MAP</text>
+<rect x="106" y="110" width="290" height="110" rx="12" fill="#213C3B" stroke="#8BE7D4" stroke-width="4"/>
+<text x="251" y="147" font-weight="bold" fill="#A5F6E3">EXIT</text><text x="251" y="179">Free · evacuate</text><text x="251" y="204" font-size="20">Beacon stays offline</text>
+<rect x="724" y="110" width="290" height="110" rx="12" fill="#423A27" stroke="#FFD782" stroke-width="4"/>
+<text x="869" y="147" font-weight="bold" fill="#FFE2A8">BEACON</text><text x="869" y="179">2+ energy · restore</text><text x="869" y="204" font-size="20">Transmit for rescue</text>
+<rect x="432" y="259" width="256" height="56" rx="8" fill="#6C7D80"/><text x="560" y="295" font-size="22" fill="#111A1C" font-weight="bold">OBSTACLE</text>
+<rect x="82" y="285" width="60" height="68" rx="8" fill="#6C7D80"/><rect x="978" y="285" width="60" height="68" rx="8" fill="#6C7D80"/>
+<path d="M523 385 L322 385 L322 239" fill="none" stroke="#A5F6E3" stroke-width="6" stroke-linejoin="round" stroke-dasharray="16 10"/>
+<path d="M597 385 L798 385 L798 239" fill="none" stroke="#FFE2A8" stroke-width="6" stroke-linejoin="round" stroke-dasharray="16 10"/>
+<path d="M308 253 L322 231 L336 253 M784 253 L798 231 L812 253" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532" y="350" width="56" height="60" rx="8" fill="#F7FAFA"/><path d="M560 361 L576 388 L544 388 Z" fill="#14262D"/>
+<text x="560" y="448" font-weight="bold">START · 3 ENERGY</text><text x="560" y="477" font-size="20">Choose one upgrade; navigate and interact.</text>
+</g></svg>
