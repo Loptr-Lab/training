@@ -92,3 +92,11 @@ test('optional memoir resource leads with free private practice and discloses th
  assert.match(section[0],/not a recommendation to buy/);
  assert.doesNotMatch(section[0],/<form\b|<iframe\b|<script\b|\?ref=/);
 });
+
+
+test('optional founder reading preserves seven-book plan and independent free participation',()=>{
+ const html=build();
+ assert.match(html,/<section id="founder-community-reading" class="panel"/);
+ for(const value of ['Startup Communities','The Startup Community Way','Brad Feld and Ian Hathaway','https://www.freecodecamp.org/learn/','https://kentcdodds.com/blog/how-i-learn-an-open-source-codebase','Five-minute exercise:','No private correspondence or personal history is published.']) assert.ok(html.includes(value),value);
+ assert.equal((html.match(/class="panel threshold-book"/g)||[]).length,7);
+});
