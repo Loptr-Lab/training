@@ -110,6 +110,25 @@
 <noscript><p>JavaScript is off: the audio, text rhythm instructions and sheet downloads still work.</p></noscript>
 <script src="../assets/safe-harbor/safe-harbor-rhythm.js" defer></script>
 </section>
+<section id="ipad-score-bridge" class="panel" aria-labelledby="score-title">
+<h3 id="score-title">Edit your score on the device you have</h3>
+<p><strong>Local-first pilot.</strong> Open the included four-bar MusicXML or your own short, uncompressed, single-part melody. Change one pitch, keep every duration and rest, preview an optional reference tone, and save a new MusicXML copy. Your original remains intact. No account, upload or subscription.</p>
+<p>This is a pitch-editing exercise, not a full notation or MIDI editor. No chords within notes, multiple voices, ties, transposing parts, compressed MXL, or external XML declarations. For complex scores use a full notation editor. Changes do not update the seven-track MIDI, PDF or recorded mix.</p>
+<div class="actions"><button type="button" class="button" id="score-sample">Open Safe Harbor example</button></div>
+<div class="display-controls"><label for="score-file">Or open a local MusicXML file (up to 256 KB)</label><input type="file" id="score-file" accept=".musicxml,.xml,application/xml,text/xml,application/vnd.recordare.musicxml+xml"></div>
+<p id="score-status" role="status" aria-live="polite">Choose an example or your own score to begin.</p>
+<div class="display-controls">
+<label for="score-note">Choose pitched note<select id="score-note" disabled></select></label>
+<label for="score-step">Pitch<select id="score-step" disabled><option>C</option><option>D</option><option>E</option><option>F</option><option>G</option><option>A</option><option>B</option></select></label>
+<label for="score-alter">Accidental<select id="score-alter" disabled><option value="-1">Flat</option><option value="0">Natural</option><option value="1">Sharp</option></select></label>
+<label for="score-octave">Octave<select id="score-octave" disabled><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+</div>
+<div class="actions"><button class="button" id="score-listen" type="button" disabled>Hear selected pitch</button><button class="button" id="score-apply" type="button" disabled>Apply pitch</button><button class="button" id="score-save" type="button" disabled>Save revised MusicXML</button><button class="button" id="score-clear" type="button" disabled>Clear working score</button></div>
+<h4>What to verify before expanding the pilot</h4><ol><li>Open the example, change one note, save a copy to Files, reopen it here, confirm the pitch changed and rhythm remained intact.</li><li>Import the revised file into a compatible notation editor and compare the notation, accidental and timing. Export again and compare. A rendered score is not automatically an editable score.</li><li>Ask a compensated native iPad/VoiceOver tester to complete the round trip with their usual settings and assistive input. Record failures, not just successful clicks.</li></ol>
+<p>MusicXML is documented by the <a href="https://www.w3.org/2021/06/musicxml40/tutorial/midi-compatible-part/">W3C Music Notation Community Group</a>. The remaining full score editing, MIDI round-trip, Safari Files and native accessibility validation are engineering and testing tasks, not evidence of a vendor partnership. MuseScore Studio and StaffPad are independent tools to evaluate, not requirements for this lesson.</p>
+<noscript><p>Enable JavaScript to edit locally; the original MusicXML download remains above.</p></noscript>
+<script src="../assets/safe-harbor/score-bridge.js" defer></script>
+</section>
 <h3 id="worked-prompt-card-open-door-not-generated">Worked prompt card — Open Door (not generated)</h3>
 <p>Style/description: Original understated cinematic hip-hop cue with an acoustic-rooted rhythmic texture; 80 BPM, 4/4, loose human pocket. Two close dry wooden taps, a brief gap, and one quiet third tap. A warm original electric-piano voicing and a sparse muted bass answer, with a dry rim and occasional fingerpicked acoustic guitar. Use a short call-and-response between instruments, leaving space for spoken dialogue. Establish resolve without triumph; pull the instruments away on the fourth bar, retain a clean room-tone tail. No vocals, recognizable melodies, samples, voice imitation, borrowed recordings or trailer swells. Request an instrumental development audition; measure and edit to a 15-second five-bar shape later if necessary.</p>
 <p>Optional human vocal route: bring your own revised couplet, choose an authorized performer, record a dry original take and arrange it over music you control. Keep the poem and melody decisions in the session with timestamps. No AI result is presumed suitable for CTRL Camp or any actual sync pitch.</p>
