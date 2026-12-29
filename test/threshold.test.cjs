@@ -78,3 +78,17 @@ test('optional Women Who Investigate shelf keeps fiction, evidence and consent d
  assert.match(html,/Synthetic or voluntarily supplied data|synthetic or voluntarily supplied data/);
  assert.match(html,/does not alter the seven-book reading list/);
 });
+
+
+test('optional memoir resource leads with free private practice and discloses the independent paid offer',()=>{
+ const html=build();
+ const section=html.match(/<section id="memoir-workshop"[^>]*>[\s\S]*?<\/section>/);
+ assert.ok(section,'memoir resource section');
+ assert.match(section[0],/Start free/);
+ assert.match(section[0],/private chronology/);
+ assert.match(section[0],/href="https:\/\/www\.tellyourstory\.academy\/"/);
+ assert.match(section[0],/full program at \$25,000/);
+ assert.match(section[0],/workshop pricing and upcoming availability must be confirmed/);
+ assert.match(section[0],/not a recommendation to buy/);
+ assert.doesNotMatch(section[0],/<form\b|<iframe\b|<script\b|\?ref=/);
+});

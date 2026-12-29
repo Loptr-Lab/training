@@ -49,6 +49,24 @@ Burns as guide writer and John with Paisner as book authors. Our exercises are
 original studio applications, not an endorsed course. Interpret motivational
 claims critically: limited money does not remove costs or structural barriers.
 
+## Optional writing resource — memoir development
+
+Begin free: take fifteen minutes to make a private chronology of one event,
+distinguish lived experience and recollection from source-backed facts and
+unanswered questions, and record what you learned. Use private written or
+dictated notes, at your pace, and share only by choice. Ask your local
+library about memoir writing groups or accessible writing resources.
+
+[Tell Your Story Memoir Academy](https://www.tellyourstory.academy/), led by
+Tucker Max and Emily Gindlesparger, describes a two-day introductory online
+group workshop followed by coaching, editing and guidance on the choice of
+whether to publish a memoir. Its public full-program price was $25,000
+when checked December 29, 2026; check workshop pricing, future dates,
+accessibility arrangements and terms with the provider. This independent,
+optional resource is not a recommendation to purchase, a therapy service,
+an affiliation or an enrollment requirement. Loptr Lab does not collect
+enrollment details or receive referral fees.
+
 ## Recommended Reading
 
 **World & Philosophy**
