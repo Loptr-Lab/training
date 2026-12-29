@@ -233,3 +233,5 @@ body[data-training-learning] .route-directory-link{margin-block:1rem 0}
 
 /* Bounded composition score bridge: native file picker must fit narrow/large-text panels. */
 #ipad-score-bridge input[type=file]{max-inline-size:100%;min-inline-size:0;min-block-size:3rem;font:inherit}
+#ipad-score-bridge .display-controls label{min-inline-size:0;max-inline-size:100%;flex:1 1 min(100%,14rem)}
+#ipad-score-bridge :is(select,button){min-inline-size:0;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere}
