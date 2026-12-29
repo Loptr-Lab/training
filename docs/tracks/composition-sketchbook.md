@@ -75,6 +75,28 @@ Use [Suno Custom mode](https://help.suno.com/en/articles/3197377) for your own a
 - Editorial specifics: clear edit points, removable layers, clean stop/tail, no sudden effects, no overpowering lead. Describe what must not change. Keep one variable per revision.
 - Rights: no imitation of a named artist, celebrity voice, recognizable hook, copyrighted lyric, commercial backing track, source mashup or uncleared sample; no upload of private assets.
 
+## Safe Harbor — listen, play, compose
+
+[Open the interactive rhythm and composition practice](composition-sketchbook.html#safe-harbor-rhythm). This is an original 100 BPM 4/4 cue with a B minor tonal center. The artist supplies intention and material; the editable score and session preserve creative control. No headset, registration or purchase. Listen to the 69-second source, then tap the four-bar chorus (pulse on 1/3, backbeat 2/4) in timed or untimed mode. A text grid or written annotation is equivalent. No score gates downloads.
+
+- [Original synthesized source MP3](../assets/safe-harbor/safe-harbor-source.mp3) — same original arrangement as the MIDI, no sampled recordings.
+- [Editable original seven-track MIDI session](../assets/safe-harbor/Independent-Partnership-session.mid).
+- [MusicXML four-bar guide](../assets/safe-harbor/safe-harbor-exercise.musicxml) — simplified teaching timing.
+- [Large-print score and rhythm map PDF](../assets/safe-harbor/Safe-Harbor-Composition-Lesson.pdf).
+- [Production record](../assets/safe-harbor/PRODUCTION.md) — original inputs, comparison method and release boundaries.
+
+**Practice:** compare a straight backbeat with the snare roughly 20 ms behind the beat. Keep tempo and kick fixed; record what changed in the feel and preserve both versions. Use controller, keyboard, touch, alternate input or untimed written practice; accessibility and creative expression are not scored against speed. The lesson is not a soundtrack release, canonical game mechanic or third-party license.
+
+**Future pricing test, not an active sale:** Independent rock tracks such as [this Minneapolis single](https://touchisautomatic.bandcamp.com/track/single-file) list $1 or more. [Beat Saber's licensed individual DLC](https://store.steampowered.com/app/620980/Beat_Saber/) commonly lists $1.99. Consider $1.99 only for a later rights-cleared recording plus chart; the present source remains free for noncommercial learning. [Suno's free-plan output](https://help.suno.com/en/articles/9601601) is not monetizable; keep its auditions private, separate and unpriced. No use of Beat Saber branding, code, assets, or licensed recordings in this practice.
+
+## iPad score bridge — local pitch editing pilot
+
+[Open the score bridge](composition-sketchbook.html#ipad-score-bridge). Load the Safe Harbor exercise or a local uncompressed MusicXML melody (one part, one voice, no ties/chord notes, transposition or external declarations; up to 32 measures and 256 KB). Select a pitched note, adjust step/accidental/octave, optionally hear an isolated reference tone, apply the pitch, and save a revised MusicXML copy. Original timing, rests, harmony and source file are preserved; audio, PDF and full MIDI arrangement are **not** automatically regenerated. The browser processes the file locally; no login, account, upload or checkout.
+
+- **What still needs engineering:** a complete notation and multi-voice/multi-track MIDI round trip (MusicXML and MIDI are not interchangeable), representation of note spelling, dynamics/ties, editable score layout, and preservation of provenance. A notation-rendering library alone is insufficient.
+- **Who can solve it:** Loptr Lab's front-end/Creative OS team can maintain the narrow local editor and handoff; an open-source notation engineer or Muse Group product/education engineer can advise on full MusicXML interchange; an iPad Safari specialist and compensated native VoiceOver users must validate Files import/export, large text, speech labels and alternate input. No contributor or vendor is committed.
+- **Acceptance:** import the original, change one note, save to Files, reopen and inspect the changed pitch and unchanged durations/rests. Import into an independent notation editor, re-export and compare. Verify 320 CSS px reflow, keyboard and real iPad VoiceOver/Files. Record unsupported input and no-network behavior. [MusicXML reference](https://www.w3.org/2021/06/musicxml40/tutorial/midi-compatible-part/) defines pitch and duration. No claim of native-iPad acceptance until witnessed.
+
 ## Worked prompt card — Open Door (not generated)
 
 Style/description: Original understated cinematic hip-hop cue with an acoustic-rooted rhythmic texture; 80 BPM, 4/4, loose human pocket. Two close dry wooden taps, a brief gap, and one quiet third tap. A warm original electric-piano voicing and a sparse muted bass answer, with a dry rim and occasional fingerpicked acoustic guitar. Use a short call-and-response between instruments, leaving space for spoken dialogue. Establish resolve without triumph; pull the instruments away on the fourth bar, retain a clean room-tone tail. No vocals, recognizable melodies, samples, voice imitation, borrowed recordings or trailer swells. Request an instrumental development audition; measure and edit to a 15-second five-bar shape later if necessary.

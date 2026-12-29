@@ -64,6 +64,71 @@
 <li>Editorial specifics: clear edit points, removable layers, clean stop/tail, no sudden effects, no overpowering lead. Describe what must not change. Keep one variable per revision.</li>
 <li>Rights: no imitation of a named artist, celebrity voice, recognizable hook, copyrighted lyric, commercial backing track, source mashup or uncleared sample; no upload of private assets.</li>
 </ul>
+<section id="safe-harbor-rhythm" class="panel" aria-labelledby="safe-harbor-title">
+<h3 id="safe-harbor-title">Safe Harbor — listen, play, compose</h3>
+<p>Try an original chorus from <em>Independent Partnership</em>, a 100 BPM, 4/4 alternative-rock composition sketch. Practice the pulse and backbeat before you decide to download the source. No headset, purchase, account or time limit in the untimed mode.</p>
+<p><strong>Hear the original source.</strong> This 69-second sample-free, AI-assisted synthesized rendering follows the original MIDI arrangement. It is not a Suno recording or a finished commercial master.</p>
+<audio id="harbor-audio" controls preload="metadata" src="../assets/safe-harbor/safe-harbor-source.mp3" aria-label="Original Safe Harbor instrumental source"></audio>
+<p>Timed mode plays a short count-in, then four bars from the chorus at 0:38.4. Follow the shapes toward the target line, or read the labeled beat. Match the labeled beat with the left pulse button (keyboard A) or right backbeat button (keyboard L). Untimed mode uses the same chart without playback or time pressure. The game is practice, not a hearing or motor-skill assessment.</p>
+<div class="actions" aria-label="Practice controls">
+<button id="harbor-start" class="button" type="button">Start timed practice</button>
+<button id="harbor-step" class="button" type="button">Untimed practice</button>
+<button id="harbor-pause" class="button" type="button" disabled>Pause</button>
+<button id="harbor-reset" class="button" type="button">Reset</button>
+</div>
+<svg id="harbor-track" viewBox="0 0 360 174" width="100%" height="174" role="presentation" aria-hidden="true">
+<rect x="0" y="0" width="360" height="174" rx="12" fill="#171528"/>
+<rect x="24" y="12" width="144" height="150" rx="9" fill="#302a50" stroke="#697b9b"/>
+<rect x="192" y="12" width="144" height="150" rx="9" fill="#34283f" stroke="#8d789b"/>
+<text x="96" y="31" text-anchor="middle" fill="#ffffff" font-size="16">PULSE</text>
+<text x="264" y="31" text-anchor="middle" fill="#ffffff" font-size="16">BACKBEAT</text>
+<line x1="30" y1="128" x2="162" y2="128" stroke="#c8e8ff" stroke-width="2"/>
+<line x1="198" y1="128" x2="330" y2="128" stroke="#ffdcad" stroke-width="2"/>
+<circle id="harbor-pulse-marker" cx="96" cy="128" r="12" fill="#c8e8ff" visibility="hidden"/>
+<rect id="harbor-backbeat-marker" x="252" y="116" width="24" height="24" rx="4" fill="#ffdcad" visibility="hidden"/>
+</svg>
+<p id="harbor-cue"><strong>Choose timed or untimed practice.</strong></p>
+<div class="actions" aria-label="Beat lanes">
+<button id="harbor-pulse" class="button" type="button">Pulse · A</button>
+<button id="harbor-backbeat" class="button" type="button">Backbeat · L</button>
+</div>
+<label for="harbor-progress">Beats completed</label>
+<progress id="harbor-progress" max="16" value="0">0 of 16</progress>
+<p id="harbor-result">0 of 16 beats matched · 0 passed</p>
+<p id="harbor-feedback" role="status" aria-live="polite">Ready.</p>
+<p>No flashing or automatic audio. Read the chart instead: pulse on counts 1 and 3, backbeat on counts 2 and 4; repeat for four bars. Match by tapping, keyboard, assistive input or written annotation. No score gates downloads.</p>
+<h4>Keep the source, not just the mix</h4>
+<ul>
+<li><a href="../assets/safe-harbor/safe-harbor-source.mp3" download>Download original sample-free practice mix (MP3)</a></li>
+<li><a href="../assets/safe-harbor/Independent-Partnership-session.mid" download>Editable original MIDI session (7 tracks)</a></li>
+<li><a href="../assets/safe-harbor/safe-harbor-exercise.musicxml" download>Four-bar MusicXML score (simplified teaching timing)</a></li>
+<li><a href="../assets/safe-harbor/Safe-Harbor-Composition-Lesson.pdf">Large-print score and rhythm map (PDF)</a></li>
+<li><a href="../assets/safe-harbor/PRODUCTION.md">Production version record</a></li>
+</ul>
+<p>Five-minute challenge: compare a straight backbeat against a snare roughly 20 ms late; keep tempo and kick fixed, note the emotional difference, and save both versions. Game designers can compare quiet and heavy cue variants without claiming a new mechanic or canon change. The source is free for noncommercial practice under Training's content terms. The original artist retains creative review. Later AI-assisted auditions are separate, and free-plan Suno material is not for sale or commercial game synchronization.</p>
+<p><strong>Market benchmark, not checkout:</strong> independent rock singles such as <a href="https://touchisautomatic.bandcamp.com/track/single-file">this Minneapolis example</a> are $1 or more; <a href="https://store.steampowered.com/app/620980/Beat_Saber/">Beat Saber’s licensed individual DLC tracks</a> commonly cost $1.99. A possible future rights-cleared recording plus game chart could be $1.99; this practice source and exercise remain free. No payment or partnership has been activated. See <a href="https://help.suno.com/en/articles/9601601">Suno's free-plan rights</a>.</p>
+<noscript><p>JavaScript is off: the audio, text rhythm instructions and sheet downloads still work.</p></noscript>
+<script src="../assets/safe-harbor/safe-harbor-rhythm.js" defer></script>
+</section>
+<section id="ipad-score-bridge" class="panel" aria-labelledby="score-title">
+<h3 id="score-title">Edit your score on the device you have</h3>
+<p><strong>Local-first pilot.</strong> Open the included four-bar MusicXML or your own short, uncompressed, single-part melody. Change one pitch, keep every duration and rest, preview an optional reference tone, and save a new MusicXML copy. Your original remains intact. No account, upload or subscription.</p>
+<p>This is a pitch-editing exercise, not a full notation or MIDI editor. No chords within notes, multiple voices, ties, transposing parts, compressed MXL, or external XML declarations. For complex scores use a full notation editor. Changes do not update the seven-track MIDI, PDF or recorded mix.</p>
+<div class="actions"><button type="button" class="button" id="score-sample">Open Safe Harbor example</button></div>
+<div class="display-controls"><label for="score-file">Or open a local MusicXML file (up to 256 KB)</label><input type="file" id="score-file" accept=".musicxml,.xml,application/xml,text/xml,application/vnd.recordare.musicxml+xml"></div>
+<p id="score-status" role="status" aria-live="polite">Choose an example or your own score to begin.</p>
+<div class="display-controls">
+<label for="score-note">Choose pitched note<select id="score-note" disabled></select></label>
+<label for="score-step">Pitch<select id="score-step" disabled><option>C</option><option>D</option><option>E</option><option>F</option><option>G</option><option>A</option><option>B</option></select></label>
+<label for="score-alter">Accidental<select id="score-alter" disabled><option value="-1">Flat</option><option value="0">Natural</option><option value="1">Sharp</option></select></label>
+<label for="score-octave">Octave<select id="score-octave" disabled><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+</div>
+<div class="actions"><button class="button" id="score-listen" type="button" disabled>Hear selected pitch</button><button class="button" id="score-apply" type="button" disabled>Apply pitch</button><button class="button" id="score-save" type="button" disabled>Save revised MusicXML</button><button class="button" id="score-clear" type="button" disabled>Clear working score</button></div>
+<h4>What to verify before expanding the pilot</h4><ol><li>Open the example, change one note, save a copy to Files, reopen it here, confirm the pitch changed and rhythm remained intact.</li><li>Import the revised file into a compatible notation editor and compare the notation, accidental and timing. Export again and compare. A rendered score is not automatically an editable score.</li><li>Ask a compensated native iPad/VoiceOver tester to complete the round trip with their usual settings and assistive input. Record failures, not just successful clicks.</li></ol>
+<p>MusicXML is documented by the <a href="https://www.w3.org/2021/06/musicxml40/tutorial/midi-compatible-part/">W3C Music Notation Community Group</a>. The remaining full score editing, MIDI round-trip, Safari Files and native accessibility validation are engineering and testing tasks, not evidence of a vendor partnership. MuseScore Studio and StaffPad are independent tools to evaluate, not requirements for this lesson.</p>
+<noscript><p>Enable JavaScript to edit locally; the original MusicXML download remains above.</p></noscript>
+<script src="../assets/safe-harbor/score-bridge.js" defer></script>
+</section>
 <h3 id="worked-prompt-card-open-door-not-generated">Worked prompt card — Open Door (not generated)</h3>
 <p>Style/description: Original understated cinematic hip-hop cue with an acoustic-rooted rhythmic texture; 80 BPM, 4/4, loose human pocket. Two close dry wooden taps, a brief gap, and one quiet third tap. A warm original electric-piano voicing and a sparse muted bass answer, with a dry rim and occasional fingerpicked acoustic guitar. Use a short call-and-response between instruments, leaving space for spoken dialogue. Establish resolve without triumph; pull the instruments away on the fourth bar, retain a clean room-tone tail. No vocals, recognizable melodies, samples, voice imitation, borrowed recordings or trailer swells. Request an instrumental development audition; measure and edit to a 15-second five-bar shape later if necessary.</p>
 <p>Optional human vocal route: bring your own revised couplet, choose an authorized performer, record a dry original take and arrange it over music you control. Keep the poem and melody decisions in the session with timestamps. No AI result is presumed suitable for CTRL Camp or any actual sync pitch.</p>
