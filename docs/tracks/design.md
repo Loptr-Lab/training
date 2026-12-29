@@ -40,6 +40,16 @@ Your brand is the design brief. Choose your own business, independent creative i
 
 Copy these six field labels into your Notes app or brief; add the source or exported file, alt text and version date. That record is a reusable handoff for yourself or a permitted collaborator. Our Phuck example is one application, not a required style, assignment or promise of work.
 
+### Choose your production workflow: manual or assisted
+
+The same brief, rights checks and review standard apply whether you work traditionally or use an optional AI/MCP connection. An MCP connection is never a prerequisite for learning, contributing, creating art or keeping your portfolio. Start with paper, Notes, a local image editor or a no-account HTML sketch; use a builder only if you want to.
+
+- **Traditional path:** Draft a content map and low-fidelity wireframe. Use the free educational lessons [Webflow 101](https://university.webflow.com/courses/webflow-101), [CMS Collections](https://university.webflow.com/videos/webflow-collections-overview) and [Accessibility on the web](https://university.webflow.com/courses/web-accessibility) if Webflow suits your needs. Build with components and ordinary form fields; your existing website builder, hand-coded HTML or paper prototype is equally valid. The hosted builder may have plan or account limits; do not buy anything to complete the lesson.
+- **Optional assisted path:** Supply the same brief and approved inputs to your chosen assistant or MCP connector. Ask for a wireframe or reusable asset, verify the output, and edit it yourself. Limit connected access to the project, with explicit approval before public changes or publishing. Never put private source records, credentials or unapproved third-party assets into a tool. Stop or switch to manual work at any time.
+- **Shared deliverable: a portable content kit.** Save a human-readable brief (purpose, tone, audience, one useful CTA), page/wireframe sketch, copy and alt text, editable source artwork and web-ready exports, caption/transcript where needed, palette/type, source and license receipts, publication/permission status, revision date and accessibility checks. A plain text folder and original files count. Use SVG/PNG/WebP, accessible HTML, Markdown or PDF as appropriate; retain editable originals. Package only material you have rights to share.
+
+Exercise: choose a product, service or story of your own. Design one card leading to a verified existing destination, one optional referral or educational resource, and a simple page that hosts the card. Record whether it was done manually or with assistance, not a score for your tool choice. Ask a willing peer to reproduce the handoff without needing your software account. Keep everything private until you explicitly choose to share it. No account, purchase, MCP, publication or third-party brand is necessary.
+
 ### Optional 15–30 minutes: build and hand off
 
 - Use the compact spirit of a 468 × 60 web banner from the early web, with futuristic restraint that fits the actual host page. Treat those dimensions as inspiration, not a fixed-height container: keep essential copy real text, readable as it wraps on a phone, and do not shrink it to fit.
