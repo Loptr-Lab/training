@@ -17,15 +17,28 @@ Test common documents and prototypes at the participant's required scale and inp
 
 ## Useful Intermissions — 15 for 5 House-Ad Challenge
 
-Turn a familiar banner into a moment of humor, clarity and genuine help. Invent your own crossover between one Loptr Lab experience and a real mission, service or product that meets a visitor’s need. The goal is a voluntary useful action, not money, attention or a client’s deliverable. Start with what you have: paper, Notes or any accessible design tool.
+Turn a familiar banner into a moment of humor, clarity and genuine help for your own brand, mission or creative project. Start with a visitor’s real need; choose a useful service, resource or product they can explore voluntarily. A crossover with Loptr Lab or another complementary brand is optional, not required promotion; the entire exercise can be completed independently. The goal is a voluntary useful action, not money, attention or a client’s deliverable. Start with what you have: paper, Notes or any accessible design tool.
 
 ### Start free: 5-minute brief
 
 1. Choose a situation, not a demographic to target: someone looking for free social play, a library resource, an accessible tool, a career exercise or an independent artist’s official work. Find one official, working destination. Note who provides it, when you checked it, whether it costs anything, eligibility, account requirements and any material limitations. Offer a free or no-account alternative where possible.
 2. Choose a lawful original image, your own drawing or a clearly permitted asset; record its source, permission and edits. If permission is uncertain, use a text-only mockup or an original placeholder. A public image is not automatically licensed for reuse.
 3. Write one short copy or humor variant, a truthful benefit and one optional next action. Aim the joke at a familiar design habit or system, not someone’s illness, grief, identity or exploitation. No false scarcity, medical advice, guaranteed outcomes or unverified claims.
-4. Label the relationship: first-party demo of our own work, independent unpaid recommendation, or paid/sponsored content requiring disclosure, agreed terms and appropriate rights. This practice is not sponsored content or an offer to perform unpaid client work.
+4. Label the relationship: first-party demo of your own work, independent unpaid recommendation, or paid/sponsored content requiring disclosure, agreed terms and appropriate rights. This practice is not sponsored content or an offer to perform unpaid client work.
 5. Save the headline, helpful link, cost/eligibility note, relationship label and asset receipt privately. Ask: would this still be worth seeing if the visitor ignores it? A complete text brief is a valid result.
+
+### Transfer to your own brand
+
+Your brand is the design brief. Choose your own business, independent creative identity, community mission, or a fictional practice brand. A real client's brief requires their permission; actual commissioned production is separate paid work. You can apply this lesson without using any Loptr Lab assets, colors, names or services.
+
+- **Brand / audience / placement:** Name your brand and mission, the visitor’s situation, and the actual page, newsletter, event program or other space where the message belongs.
+- **Promise / voice:** Write one honest brand promise, then three words for how your brand speaks. What kind of humor fits, and where is the line?
+- **Visual identity:** Choose brand colors, typography, spacing, readable contrast and focus tokens; name one owned or properly licensed asset. Record its source, permissions, edits and any AI assistance. Do not import our palette or character as a requirement.
+- **Destination / relationship / action:** Choose one verified useful link, its cost and eligibility constraints, your relationship to its provider, and one optional next step. A crossover with another brand is only an option where the fit and rights are clear.
+- **Two concepts:** Sketch version A and B (for example, a witty headline and a quieter direct version) with the same honest action and visual identity. Text-only or paper sketches count. Keep the placement and accessibility checks from this lesson.
+- **Evidence / decision:** Ask a willing peer to find the intended action, read or skip it, and explain whether it helped. Record one meaningful observation and the check date, then choose retain, change or drop, with your reason. If no peer is available, record a self-check and mark independent feedback pending.
+
+Copy these six field labels into your Notes app or brief; add the source or exported file, alt text and version date. That record is a reusable handoff for yourself or a permitted collaborator. Our Phuck example is one application, not a required style, assignment or promise of work.
 
 ### Optional 15–30 minutes: build and hand off
 
