@@ -73,3 +73,23 @@ test('directory inventories every authored HTML page and sitemap lists every can
   assert.equal(relative.endsWith('/')||relative===''?relative+'index.html':relative,file,href);
  }
 });
+
+test('Meridian homepage milestone links to existing practice without exposing evaluation build',()=>{
+ const home=read('index.html'),qa=read('tracks/accessible-playtesting-qa.html');
+ const card=home.match(/<section class="panel featured-resource" aria-labelledby="meridian-milestone">([\s\S]*?)<\/section>/);
+ assert.ok(card);
+ assert.match(card[1],/id="meridian-milestone"/);
+ assert.match(card[1],/2 of 3/);
+ assert.match(card[1],/3 of 3/);
+ assert.match(card[1],/not independently repeated/);
+ assert.match(card[1],/acceptance remain outstanding/);
+ assert.equal((card[1].match(/<li><strong>/g)||[]).length,5);
+ assert.doesNotMatch(card[1],/https?:\/\/|<iframe|<img|<style|<script/);
+ for(const [,href] of card[1].matchAll(/href="([^"]+)"/g)){
+  const [dest,anchor]=href.split('#');
+  assert.ok(fs.existsSync(path.resolve(root,dest)),href);
+  if(anchor)assert.ok(read(dest).includes('id="'+anchor+'"'),href);
+ }
+ assert.match(qa,/href="..\/index\.html#meridian-milestone"/);
+ assert.match(home,/href="https:\/\/loptrlab\.com\/training\/"/);
+});
