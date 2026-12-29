@@ -59,7 +59,7 @@ Share only when you choose, with no personal records, third-party imagery or pri
 
 ## 4 · Report and verify like a professional
 
-See the [Meridian field-lab milestone](../index.html#meridian-milestone) for a real founder-led prototype review: isolate one blocked interaction, propose a small repair, and plan a repeatable retest. The revised build's acceptance remains open.
+See the [Meridian field-lab milestone](../index.html#meridian-milestone) for a real founder-led prototype review: isolate one blocked interaction, request a small repair, and repeat the affected task. An independent pointer retest completed it; physical device and assistive-technology acceptance remain open.
 
 Use this report template for each finding:
 

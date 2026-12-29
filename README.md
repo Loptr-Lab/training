@@ -53,7 +53,7 @@ The [guide homepage](./docs/index.html) is the canonical orientation page. It as
 
 ## How we work: from brief to evidence
 
-The [Meridian field-lab milestone](./docs/index.html#meridian-milestone) follows [Last Relay](./docs/tracks/last-relay-mobile-prototyping.html) with a founder-directed 3D passenger-airship study, an independently observed interaction barrier, and a bounded revision and retest plan. It is an original learning fixture, not a commercial release or a canon change. Use the existing [accessible QA lessons](./docs/tracks/accessible-playtesting-qa.html#qa-4) to document what happened, what changed and what remains unverified. Vendor evaluation links, screenshots and benchmark claims stay out of the public lesson pending clarification.
+The [Meridian field-lab milestone](./docs/index.html#meridian-milestone) follows [Last Relay](./docs/tracks/last-relay-mobile-prototyping.html) with a founder-directed 3D passenger-airship study, an independently observed interaction barrier (2 of 3), a bounded revision and an independent completed direct-route pointer retest (3 of 3), with native-device acceptance still outstanding. It is an original learning fixture, not a commercial release or a canon change. Use the existing [accessible QA lessons](./docs/tracks/accessible-playtesting-qa.html#qa-4) to document what happened, what changed and what remains unverified. Vendor evaluation links, screenshots and benchmark claims stay out of the public lesson pending clarification.
 
 ## Project asset learning resources
 

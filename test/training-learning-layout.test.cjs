@@ -80,6 +80,8 @@ test('Meridian homepage milestone links to existing practice without exposing ev
  assert.ok(card);
  assert.match(card[1],/id="meridian-milestone"/);
  assert.match(card[1],/2 of 3/);
+ assert.match(card[1],/3 of 3/);
+ assert.match(card[1],/not independently repeated/);
  assert.match(card[1],/acceptance remain outstanding/);
  assert.equal((card[1].match(/<li><strong>/g)||[]).length,5);
  assert.doesNotMatch(card[1],/https?:\/\/|<iframe|<img|<style|<script/);
