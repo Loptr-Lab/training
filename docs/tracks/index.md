@@ -13,6 +13,7 @@ Choose the work you want to do before comparing equipment. For every track, docu
 | [AI-assisted cinematic production](./ai-assisted-cinematic-production.md) | Storyboard original scenes, evaluate AI-assisted video/VFX workflows, document rights and provenance, and compare costs. |
 | [Audio](./audio.md) | Record, edit, mix, monitor, export, and archive. |
 | [Design](./design.md) | Research, compose, prototype, review, and export. |
+| [Merchandise & Hardware Design](./merchandise-hardware-design.md) | Design personal hardware, manufacture and repair, and prepare original merchandise. |
 | [Hybrid creative technology](./hybrid-creative-technology.md) | Combine code, media, interactive tools, and production workflows. |
 
 Optional project exercise: [maker game systems](./maker-game-systems.md) compares a proposed digital pinball pilot with an unbuilt Duet LED chessboard design study. Their project repositories retain their own rules and approval boundaries.
