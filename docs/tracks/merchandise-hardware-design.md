@@ -23,7 +23,7 @@ Use the [Loptr Lab Design Bible](https://github.com/Loptr-Lab/veiled-dominion-en
 ![Two proposed case silhouettes: the Socialite has a compact rotary control and the Curator has a keyboard; conceptual shells leave control areas exposed.](../assets/creator-os-handheld-concept.svg)
 Original interface silhouette study. Not a measured enclosure, product photograph or printable geometry.
 
-Both concepts should communicate their role at a glance through proportion, material, silhouette and tactile cues. Distinctive appearance is welcome; neither role is assigned by a purchase or someone's ability to use a small screen. A larger accessible Creator OS interface remains an equivalent route.
+Both concepts should communicate their role at a glance through proportion, material, silhouette and tactile cues. Distinctive appearance is welcome; neither role is assigned by a purchase or someone's ability to use a small screen. A larger accessible Creator OS interface remains a route for the learning exercise and virtual experience. It does not complete a physical-only equipment task: that requires the specified actual device, rented, owned or gifted.
 
 ### Start with real mechanical references
 
