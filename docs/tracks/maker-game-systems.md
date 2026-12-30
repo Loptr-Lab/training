@@ -45,3 +45,5 @@ institutional terms; Loptr Lab’s eligibility, kit allocation or staff support 
 not established. [Made-Sick’s resource records](https://made-sick.org/directory.html#resource-ifixit-repair-learning)
 own the dated external descriptions. No endorsement, sponsorship, grant or
 iFixit affiliation is claimed.
+
+For the separate industrial-design exercise, see [Creator OS personal handheld design](./merchandise-hardware-design.md#design-your-own-hardware--creator-os-handheld-alpha).

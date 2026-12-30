@@ -34,7 +34,8 @@ test('home leads with learner action then journey before the featured labs; deve
 test('career selection comes before equipment; QA lesson and lab have direct first actions',()=>{
  const tracks=read('tracks/index.html'),qa=read('tracks/accessible-playtesting-qa.html'),lab=read('ai-engineering/applied-projects/play-it-forward/index.html');
  assert.ok(tracks.indexOf('id="select-track"')<tracks.indexOf('See development equipment requirements'));
- assert.equal((tracks.match(/class="learning-track-card"/g)||[]).length,11);
+ assert.equal((tracks.match(/class="learning-track-card"/g)||[]).length,12);
+ assert.match(tracks,/href="\.\/merchandise-hardware-design.html"/);
  assert.ok(qa.indexOf('id="qa-1"')<qa.indexOf('id="qa-0"'));
  assert.match(qa,/href="#qa-1">Start lesson 1/);
  assert.match(lab,/href="\.\/01-footage-to-adventure.html">Start experiment 01/);
@@ -47,7 +48,7 @@ test('learner route map has five existing stops, real career branches and PIXIE 
  const stops=[...route[1].matchAll(/<a class="learning-step" href="([^"]+)"/g)].map(m=>m[1]);
  assert.deepEqual(stops,['./threshold.html','./tracks/index.html','./independent-work.html#break-this-build-2027','./pixie-contributors.html#work-to-evidence','./independent-work.html']);
  const branch=home.match(/<aside class="panel route-branches"[\s\S]*?<\/aside>/)[0];
- for(const dest of ['tracks/software-development.html','tracks/game-development.html','tracks/accessible-playtesting-qa.html','tracks/audio.html','tracks/video.html','tracks/design.html','tracks/art-animation.html','tracks/hybrid-creative-technology.html','ai-engineering/index.html','pixie-contributors.html#work-to-evidence']){
+ for(const dest of ['tracks/software-development.html','tracks/game-development.html','tracks/accessible-playtesting-qa.html','tracks/audio.html','tracks/video.html','tracks/design.html','tracks/merchandise-hardware-design.html','tracks/art-animation.html','tracks/hybrid-creative-technology.html','ai-engineering/index.html','pixie-contributors.html#work-to-evidence']){
   assert.ok(branch.includes('href="./'+dest+'"'),dest);
  }
  for(const [,href] of branch.matchAll(/href="([^"]+)"/g)){
