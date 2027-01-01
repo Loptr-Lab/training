@@ -6,3 +6,4 @@ Illustrative stock photographs downloaded January 1, 2027 under the [Pexels Lice
 - `access-scout.jpg` (1125 × 750): [Marcus Aurelius](https://www.pexels.com/photo/photo-of-woman-talking-through-smartphone-while-using-laptop-4064227/).
 - `maker.jpg` (1124 × 750): [ThisIsEngineering](https://www.pexels.com/photo/woman-soldering-pcb-in-school-19895844/).
 - `host.jpg` (1125 × 750): [Matheus Bertelli](https://www.pexels.com/photo/group-of-diverse-people-gathering-and-listening-to-lecture-3856020/).
+- `travel-agent.jpg` (1125 × 750): [Anna Tarazevich](https://www.pexels.com/photo/person-in-using-a-laptop-5481255/); illustrative, not a Nomadico guest or property.
