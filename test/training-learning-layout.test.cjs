@@ -81,6 +81,16 @@ test('Phuck’s Accelerator stays discoverable, evidence-led and benefits-safe',
   assert.match(independent,/href="\.\/phucks-accelerator\.html"/);
   for (const id of ['builds','ninety-days','programs','reviews','worksheet']) assert.match(html,new RegExp('id="'+id+'"'));
   assert.equal((html.match(/BUILD 0[1-4] ·/g)||[]).length,4);
+  const photos = [...html.matchAll(/<img src="\.\/assets\/accelerator\/([^"]+)" width="(112[45])" height="750" alt="([^"]+)" loading="lazy" decoding="async">/g)];
+  assert.equal(photos.length,4);
+  for(const [,file,,alt] of photos){
+    const image=fs.readFileSync(path.join(root,'assets','accelerator',file));
+    assert.equal(image.readUInt16BE(0),0xffd8,file);
+    assert.ok(alt.length>20,file);
+  }
+  for(const credit of ['George Milton','Marcus Aurelius','ThisIsEngineering','Matheus Bertelli']) assert.ok(html.includes(credit+' · Pexels'),credit);
+  assert.match(html,/not program participants or endorsers/);
+
   for(const text of ['DAYS 1–30','DAYS 31–60','DAYS 61–90','WAITLISTED WHEN CHECKED','APPLICATIONS CLOSED','UNVERIFIED','PROVIDER-SELECTED','INDEPENDENT RESEARCH','no affiliation with listed programs']) assert.ok(html.includes(text),text);
   assert.match(html,/No application or financial transaction is required/);
   assert.match(html,/keep individual records private/);
