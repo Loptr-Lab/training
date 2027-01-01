@@ -73,3 +73,27 @@ test('directory inventories every authored HTML page and sitemap lists every can
   assert.equal(relative.endsWith('/')||relative===''?relative+'index.html':relative,file,href);
  }
 });
+
+test('Phuck’s Accelerator stays discoverable, evidence-led and benefits-safe',()=>{
+  const html=read('phucks-accelerator.html');
+  const home=read('index.html'),independent=read('independent-work.html');
+  assert.match(home,/href="\.\/phucks-accelerator\.html"/);
+  assert.match(independent,/href="\.\/phucks-accelerator\.html"/);
+  for (const id of ['builds','ninety-days','programs','reviews','worksheet']) assert.match(html,new RegExp('id="'+id+'"'));
+  assert.equal((html.match(/BUILD 0[1-4] ·/g)||[]).length,4);
+  for(const text of ['DAYS 1–30','DAYS 31–60','DAYS 61–90','WAITLISTED WHEN CHECKED','APPLICATIONS CLOSED','UNVERIFIED','PROVIDER-SELECTED','INDEPENDENT RESEARCH','no affiliation with listed programs']) assert.ok(html.includes(text),text);
+  assert.match(html,/No application or financial transaction is required/);
+  assert.match(html,/keep individual records private/);
+  assert.match(html,/href="https:\/\/soar-ky\.org\/soar-innovation\/catalyze\/"/);
+  assert.match(html,/name="twitter:card" content="summary_large_image"/);
+  assert.match(html,/property="og:image" content="https:\/\//);
+  assert.equal((html.match(/property="og:image"/g)||[]).length,1);
+  assert.doesNotMatch(html,/<form\b|<input\b|<iframe\b|\sstyle="/i);
+  for(const [,href] of html.matchAll(/href="([^"]+)"/g)){
+    if(href.startsWith('https:')||href.startsWith('mailto:'))continue;
+    const [dest,anchor]=href.split('#');
+    const target=dest?path.resolve(root,dest.split('?')[0]):path.resolve(root,'phucks-accelerator.html');
+    assert.ok(fs.existsSync(target),href);
+    if(anchor)assert.ok(fs.readFileSync(target,'utf8').includes('id="'+anchor+'"'),href);
+  }
+});

@@ -34,6 +34,7 @@ The [guide homepage](./docs/index.html) is the canonical orientation page. It as
 | [Break This Build 2027: start where you are](./docs/independent-work.html#break-this-build-2027) | Start free with what you have, build evidence for paid work, and plan around benefits and equipment needs. |
 | [The Threshold introductory fit class](./docs/threshold-fit.html) | Required reading and mutual-fit preparation before scoped collaboration. |
 | [Independent-work pathway](./docs/independent-work.html) | Choose project contributions, paid client work or self-employment preparation. |
+| [Phuck’s Accelerator](./docs/phucks-accelerator.html) | Choose a founder character build, follow a 90-day plan, compare actual program eligibility and review lived-experience evidence. |
 | [Career tracks](./docs/tracks/index.md) | Start with the work you want to do. |
 | [Accessible Playtesting & QA](./docs/tracks/accessible-playtesting-qa.html) | Develop inclusive game testing skills and evidence for paid assignments; featured GameXcel pilot. |
 | [Art & Animation learning path](./docs/tracks/art-animation.html) | Drawing fundamentals, gesture, visual development and portfolio practice; includes a curated Proko resource path. |
